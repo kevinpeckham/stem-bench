@@ -1,0 +1,6565 @@
+{
+	"note": "Study 53 corpus (docs/BRIEF-STUDY53.md). Built by scripts/build-fixture53.ts. Truth keys are named as the app's detectors name a key. Chord runs in results/study53-chords/<id>.json.",
+	"items": [
+		{
+			"id": "mmkk-eat-all-the-clocks",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/eat-all-the-clocks/mix.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-eat-all-the-clocks/0.32000.f32le.raw",
+				"corpus-study53/real/mmkk-eat-all-the-clocks/1.32000.f32le.raw",
+				"corpus-study53/real/mmkk-eat-all-the-clocks/2.32000.f32le.raw",
+				"corpus-study53/real/mmkk-eat-all-the-clocks/3.32000.f32le.raw",
+				"corpus-study53/real/mmkk-eat-all-the-clocks/4.32000.f32le.raw"
+			],
+			"durationSec": 147.47736961451247,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "61151f012111ea31e36a59198c89c08a93a84c3cebfafb4fdd8d169fabaeda86"
+		},
+		{
+			"id": "mmkk-i-liked-you-wild",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/i-liked-you-wild/4Dp0OhGGJHBgeOA6SQY6F.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-i-liked-you-wild/0.32000.f32le.raw"
+			],
+			"durationSec": 33.156009070294786,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "b3a9d4819a59f37147b8f42bca9096a6b8afe4d86d551b71acdb5b3141d8d296"
+		},
+		{
+			"id": "mmkk-interbellum",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/interbellum/mix.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-interbellum/0.32000.f32le.raw",
+				"corpus-study53/real/mmkk-interbellum/1.32000.f32le.raw",
+				"corpus-study53/real/mmkk-interbellum/2.32000.f32le.raw",
+				"corpus-study53/real/mmkk-interbellum/3.32000.f32le.raw",
+				"corpus-study53/real/mmkk-interbellum/4.32000.f32le.raw",
+				"corpus-study53/real/mmkk-interbellum/5.32000.f32le.raw"
+			],
+			"durationSec": 135.18934240362813,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "excluded",
+				"gradedChanges": [],
+				"note": "the setting holds C only; the band's chart has an A major section (DAOM) from 110.6 s and returns to C: changes not graded"
+			},
+			"sha256": "4fc21adebb6eb58e6c8d1eaa2beba818271a3e699c5453c7445b189ae1abcb68"
+		},
+		{
+			"id": "mmkk-letter-lands",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/letter-lands/mix.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-letter-lands/0.32000.f32le.raw",
+				"corpus-study53/real/mmkk-letter-lands/1.32000.f32le.raw",
+				"corpus-study53/real/mmkk-letter-lands/2.32000.f32le.raw",
+				"corpus-study53/real/mmkk-letter-lands/3.32000.f32le.raw",
+				"corpus-study53/real/mmkk-letter-lands/4.32000.f32le.raw"
+			],
+			"durationSec": 141.33333333333334,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "df82f377fae54dd21260631db2ebf0b04282db81a3bdcf30698f3852e6e4d3ce"
+		},
+		{
+			"id": "mmkk-mop-heart",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/mop-heart/mix.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-mop-heart/0.32000.f32le.raw",
+				"corpus-study53/real/mmkk-mop-heart/1.32000.f32le.raw",
+				"corpus-study53/real/mmkk-mop-heart/2.32000.f32le.raw",
+				"corpus-study53/real/mmkk-mop-heart/3.32000.f32le.raw"
+			],
+			"durationSec": 114.02666666666667,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					},
+					{
+						"start": 99.6429,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 99.6429,
+						"value": "B major"
+					}
+				],
+				"note": "the setting changes to B major at 99.64 s (the Outro)"
+			},
+			"sha256": "5d38c6e189fbeb4ec265553d99b4221f9dd6c1c9daad69c69ea86a1c563ec6e0"
+		},
+		{
+			"id": "mmkk-peaceful-dreams",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/peaceful-dreams/mix.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-peaceful-dreams/0.32000.f32le.raw",
+				"corpus-study53/real/mmkk-peaceful-dreams/1.32000.f32le.raw",
+				"corpus-study53/real/mmkk-peaceful-dreams/2.32000.f32le.raw",
+				"corpus-study53/real/mmkk-peaceful-dreams/3.32000.f32le.raw",
+				"corpus-study53/real/mmkk-peaceful-dreams/4.32000.f32le.raw",
+				"corpus-study53/real/mmkk-peaceful-dreams/5.32000.f32le.raw"
+			],
+			"durationSec": 256.7040362811791,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "8628eb9cfb184ee1974c4a45dedca006ec56996ec938b1b00b4b88d81137b48e"
+		},
+		{
+			"id": "mmkk-the-bells",
+			"group": "mmkk",
+			"truthKind": "typed",
+			"truthSource": "the band's key setting on stemshovel.com (corpus/fixture-mmkk.json declared.key), typed by Kevin",
+			"mix22": "corpus-mmkk/the-bells/RP6qn0dn0V4LSo1qtDxEK.m4a.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/mmkk-the-bells/0.32000.f32le.raw"
+			],
+			"durationSec": 94.39868480725623,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "a7fccb7b0f317cb9069254f982281769864da18a00f5cc41248e13551a8948ea"
+		},
+		{
+			"id": "jw-let-it-in",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study34-truth/jw-let-it-in.truth.json declared.key)",
+			"mix22": "corpus-study34/jw-let-it-in.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-let-it-in/0.32000.f32le.raw"
+			],
+			"durationSec": 241.63950113378684,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "632c81db936768cd271c5d706614d9dfbf30457ed11c46e40c44127de5949314"
+		},
+		{
+			"id": "jw-same-boat",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study34-truth/jw-same-boat.truth.json declared.key)",
+			"mix22": "corpus-study34/jw-same-boat.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-same-boat/0.32000.f32le.raw"
+			],
+			"durationSec": 202.52843537414967,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "11ef10420358acd7d8aaff7a7b2beb49f2d429a8663ed4ecb2794293039db024"
+		},
+		{
+			"id": "jw-cherubs",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-cherubs.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-cherubs.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-cherubs/0.32000.f32le.raw"
+			],
+			"durationSec": 256.36340136054423,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "44c138811a084a02529de826a8d279e80cdbc007a66aa79b9bde53808d93e80a"
+		},
+		{
+			"id": "jw-california-lullabye",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-california-lullabye.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-california-lullabye.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-california-lullabye/0.32000.f32le.raw"
+			],
+			"durationSec": 253.78068027210884,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "3a3c5fdd222e9f8f4bb508e3d6e496c84e555cb4c74fe4bb1c48b2a4a1cf987d"
+		},
+		{
+			"id": "jw-afterglow",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-afterglow.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-afterglow.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-afterglow/0.32000.f32le.raw"
+			],
+			"durationSec": 207.78666666666666,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "1c6faa9e33bdb9f8f9f452677675f69e2d09f866066a3297d689fe579f527e88"
+		},
+		{
+			"id": "jw-gravity",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-gravity.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-gravity.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-gravity/0.32000.f32le.raw"
+			],
+			"durationSec": 235.47945578231293,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "4fd8b8f2eebf04cd1c7185a5b75dbca7b210ee79b2c9d4d1cd0ce51379f434a0"
+		},
+		{
+			"id": "jw-my-favorite-regret",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-my-favorite-regret.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-my-favorite-regret.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-my-favorite-regret/0.32000.f32le.raw"
+			],
+			"durationSec": 267.2018594104308,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "2f3c470bb8d062e00ca5f858a0a766fb1a12c5e5f7d9c5a31981c73ab062f72d"
+		},
+		{
+			"id": "jw-im-letting-go",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-im-letting-go.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-im-letting-go.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-im-letting-go/0.32000.f32le.raw"
+			],
+			"durationSec": 192.17333333333335,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "ffa088a50830ff93ad19c73c7619d99c4616c4958fc5e737a0572b84731954ff"
+		},
+		{
+			"id": "jw-swansong",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-swansong.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-swansong.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-swansong/0.32000.f32le.raw"
+			],
+			"durationSec": 261.50743764172336,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "417c40d4f9ba7cf45f7f38878cc820f1f5894f05de793cf892976d1503374359"
+		},
+		{
+			"id": "jw-goodbye-to-spring",
+			"group": "jw",
+			"truthKind": "typed",
+			"truthSource": "the artist's declared key on joshwoodward.com (corpus/study35-truth/jw-goodbye-to-spring.truth.json declared.key)",
+			"mix22": "corpus-study35/jw-goodbye-to-spring.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jw-goodbye-to-spring/0.32000.f32le.raw"
+			],
+			"durationSec": 246.3249433106576,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "ddf94bddf6dc45b8d324498b4e3d9d7ba065b1cf745765c49f57083748e4464a"
+		},
+		{
+			"id": "jaah-dippermouth-blues",
+			"group": "jaah",
+			"truthKind": "typed",
+			"truthSource": "JAAH annotation key \"C major\" (MTG, CC BY; corpus/study34-truth/dippermouth-blues.truth.json)",
+			"mix22": "corpus-study34/dippermouth-blues.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jaah-dippermouth-blues/0.32000.f32le.raw"
+			],
+			"durationSec": 150.12571428571428,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "3da9cbaf82f45663d0ada6a791f9f9bc415d6247920bd4dd70db0c4d7c84cddd"
+		},
+		{
+			"id": "jaah-livery-stable-blues",
+			"group": "jaah",
+			"truthKind": "typed",
+			"truthSource": "JAAH annotation key \"Eb major\" (MTG, CC BY; corpus/study34-truth/livery-stable-blues.truth.json)",
+			"mix22": "corpus-study34/livery-stable-blues.mp3.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/jaah-livery-stable-blues/0.32000.f32le.raw"
+			],
+			"durationSec": 187.53414965986394,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "dc0a50b8e698808d583797f6e4f5024b0e32191296f83486407d3f70fa07db38"
+		},
+		{
+			"id": "gs-BN1-129-Eb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN1-129-Eb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN1-129-Eb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN1-129-Eb/0.32000.f32le.raw"
+			],
+			"durationSec": 22.32439909297052,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "31e5b38fe4cadbb970834f7ed8d51bdbef0adcc9fb4d8349767c2f5de63624f0"
+		},
+		{
+			"id": "gs-BN1-147-Gb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN1-147-Gb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN1-147-Gb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN1-147-Gb/0.32000.f32le.raw"
+			],
+			"durationSec": 19.58562358276644,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "1c97678cfe23b831d1be7a77f856f8cfb4e03368af118c3cf9750b9b8d4eef58"
+		},
+		{
+			"id": "gs-BN2-131-B",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN2-131-B_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN2-131-B_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN2-131-B/0.32000.f32le.raw"
+			],
+			"durationSec": 29.30639455782313,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "a960e1dfbec7106229eb5827a285f7245cc434981c4284eb7213eb61b6047f07"
+		},
+		{
+			"id": "gs-BN2-166-Ab",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN2-166-Ab_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN2-166-Ab_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN2-166-Ab/0.32000.f32le.raw"
+			],
+			"durationSec": 23.13002267573696,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "046a58a8a6ecc9b4df2d7502874ba29b3f0fd13d22f5a2a0c4198612e592eb9e"
+		},
+		{
+			"id": "gs-BN3-119-G",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN3-119-G_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN3-119-G_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN3-119-G/0.32000.f32le.raw"
+			],
+			"durationSec": 32.26321995464853,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "ee28a3aa8094e9b79f431a0cbe2b817a3433f1b37820717ae19cd1938896b44a"
+		},
+		{
+			"id": "gs-BN3-154-E",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_BN3-154-E_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_BN3-154-E_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-BN3-154-E/0.32000.f32le.raw"
+			],
+			"durationSec": 24.93201814058957,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "390ab9004210aef35d6595f97144e340f3b6baedfe911554290c298b39592f53"
+		},
+		{
+			"id": "gs-Funk1-114-Ab",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk1-114-Ab_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk1-114-Ab_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk1-114-Ab/0.32000.f32le.raw"
+			],
+			"durationSec": 25.258412698412698,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "73bb03069e6a50efc2e737f497e3d20e070f287ceca34871ae6b20d1a5ad0991"
+		},
+		{
+			"id": "gs-Funk1-97-C",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk1-97-C_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk1-97-C_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk1-97-C/0.32000.f32le.raw"
+			],
+			"durationSec": 29.688390022675737,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "0fb693c489f0665b3fe7a89f3be8c5f1df629cf9e656939bbbd164dba7a80e1f"
+		},
+		{
+			"id": "gs-Funk2-108-Eb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk2-108-Eb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk2-108-Eb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk2-108-Eb/0.32000.f32le.raw"
+			],
+			"durationSec": 35.54839002267574,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "2f47d0ae3e7342b45f133bb60bdd45810abce208d91292882b4dfa425b58b11e"
+		},
+		{
+			"id": "gs-Funk2-119-G",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk2-119-G_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk2-119-G_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk2-119-G/0.32000.f32le.raw"
+			],
+			"durationSec": 32.26321995464853,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "e26a036530498b220191e313ddad98edd545ee34d07ddb2fd8056f900cf65f4b"
+		},
+		{
+			"id": "gs-Funk3-112-C#",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk3-112-C#_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk3-112-C#_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk3-112-C#/0.32000.f32le.raw"
+			],
+			"durationSec": 34.284399092970524,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "189de9b6e8496e41137090ef60e49a8080627d54c2ae7274c5b8a868e0c879f2"
+		},
+		{
+			"id": "gs-Funk3-98-A",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Funk3-98-A_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Funk3-98-A_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Funk3-98-A/0.32000.f32le.raw"
+			],
+			"durationSec": 39.178820861678005,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "d24efe84858f29dca7df366eeabd992d159a037b462e9add4228bcb6eed9244d"
+		},
+		{
+			"id": "gs-Jazz1-130-D",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz1-130-D_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz1-130-D_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz1-130-D/0.32000.f32le.raw"
+			],
+			"durationSec": 22.14721088435374,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "c5429a2f3f2e6f8e2a48fd2a0d1154bc0836ac1619dfae3a8bda7dd0218aa641"
+		},
+		{
+			"id": "gs-Jazz1-200-B",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz1-200-B_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz1-200-B_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz1-200-B/0.32000.f32le.raw"
+			],
+			"durationSec": 14.4,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "d16cd2aab003330c9f55bcd3a1a92bf1de984cbd937e09c0a5b819465cf33998"
+		},
+		{
+			"id": "gs-Jazz2-110-Bb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz2-110-Bb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz2-110-Bb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz2-110-Bb/0.32000.f32le.raw"
+			],
+			"durationSec": 34.90321995464853,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "5b0bb5910e90bc05edc8d695b77dda026ff90497103825e92a3e68521a62edcd"
+		},
+		{
+			"id": "gs-Jazz2-187-F#",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz2-187-F#_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz2-187-F#_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz2-187-F#/0.32000.f32le.raw"
+			],
+			"durationSec": 20.532018140589567,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "6a9c8310da0a1322ce8fb2ba3f6a0a49be804a9709e74cc82b3f87e6e8071ec8"
+		},
+		{
+			"id": "gs-Jazz3-137-Eb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz3-137-Eb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz3-137-Eb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz3-137-Eb/0.32000.f32le.raw"
+			],
+			"durationSec": 28.023219954648525,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "8e0f1f67fed1c27bad8e35afcc56d928be649fe3650cbe33d7dfe7def45cb92c"
+		},
+		{
+			"id": "gs-Jazz3-150-C",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Jazz3-150-C_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Jazz3-150-C_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Jazz3-150-C/0.32000.f32le.raw"
+			],
+			"durationSec": 25.6,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "2a5395d95dbd07e0a45d56c196a6dafe6f165c87ce86ee848b46200c770b63c1"
+		},
+		{
+			"id": "gs-Rock1-130-A",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock1-130-A_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock1-130-A_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock1-130-A/0.32000.f32le.raw"
+			],
+			"durationSec": 22.14721088435374,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "1ba6bde7c294a2f42626005afd6bdd4635aaf6a783a08c056e69607b180a644d"
+		},
+		{
+			"id": "gs-Rock1-90-C#",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock1-90-C#_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock1-90-C#_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock1-90-C#/0.32000.f32le.raw"
+			],
+			"durationSec": 32,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "13cc520b9e1f5ab07eca0376973dda31543b5fb8e3ef88525dec7f03f0ffc1d2"
+		},
+		{
+			"id": "gs-Rock2-142-D",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock2-142-D_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock2-142-D_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock2-142-D/0.32000.f32le.raw"
+			],
+			"durationSec": 27.041632653061225,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "f0360079a6db3aa2073216b70645c0208be5d937ca62b772644eb47094c169ad"
+		},
+		{
+			"id": "gs-Rock2-85-F",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock2-85-F_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock2-85-F_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock2-85-F/0.32000.f32le.raw"
+			],
+			"durationSec": 45.173197278911566,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "763d9d9c2241fdc315aad1dada887cb644aef66e81ab55c438099c796d87939e"
+		},
+		{
+			"id": "gs-Rock3-117-Bb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock3-117-Bb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock3-117-Bb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock3-117-Bb/0.32000.f32le.raw"
+			],
+			"durationSec": 32.81641723356009,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "5c0a3fa1337de9a90c9760b82b0366f2de9f24d337863123bbf1454ceb2d6382"
+		},
+		{
+			"id": "gs-Rock3-148-C",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_Rock3-148-C_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_Rock3-148-C_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-Rock3-148-C/0.32000.f32le.raw"
+			],
+			"durationSec": 25.940816326530612,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "db9c7615d209d0530b64834911c555ad12ae4d46827ee0ab47e1db85c58ca1a4"
+		},
+		{
+			"id": "gs-SS1-100-C#",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS1-100-C#_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS1-100-C#_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS1-100-C#/0.32000.f32le.raw"
+			],
+			"durationSec": 28.8,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "00e04d8ff564707d72f165963c45469cc50c6c20489feff2153716f2773f7486"
+		},
+		{
+			"id": "gs-SS1-68-E",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS1-68-E_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS1-68-E_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS1-68-E/0.32000.f32le.raw"
+			],
+			"durationSec": 42.34639455782313,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "3b68de07815a8f6d23743fa485152a723a69979468adfeba67c244965127d5ca"
+		},
+		{
+			"id": "gs-SS2-107-Ab",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS2-107-Ab_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS2-107-Ab_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS2-107-Ab/0.32000.f32le.raw"
+			],
+			"durationSec": 35.88639455782313,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "52251e865d0ae7f69246cdc6b4c466cea3aac72b1b2cb75024f2af87cc88e761"
+		},
+		{
+			"id": "gs-SS2-88-F",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS2-88-F_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS2-88-F_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS2-88-F/0.32000.f32le.raw"
+			],
+			"durationSec": 43.62920634920635,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "dff3a557e96df1a1dc21f0593edc554cca743f4d5e19aadc0f1e3d5c7a0d0262"
+		},
+		{
+			"id": "gs-SS3-84-Bb",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS3-84-Bb_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS3-84-Bb_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS3-84-Bb/0.32000.f32le.raw"
+			],
+			"durationSec": 45.70761904761905,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "c1f0e9a6d426ff6f5bfe388df9174b2d20d5e2d5b2da5d21075f2001bec4586e"
+		},
+		{
+			"id": "gs-SS3-98-C",
+			"group": "guitarset",
+			"truthKind": "typed",
+			"truthSource": "GuitarSet v1.1.0 key_mode annotation (CC BY 4.0; 00_SS3-98-C_comp.jams)",
+			"mix22": "corpus-study38/guitarset/raw/00_SS3-98-C_comp.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/gs-SS3-98-C/0.32000.f32le.raw"
+			],
+			"durationSec": 39.178820861678005,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"sha256": "6d70981708285a7c7c1a4c8160e0e93423a294df8fc3aac857b0ab00713b64e4"
+		},
+		{
+			"id": "swd-01_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-01_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-01_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-01_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 311.6930612244898,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					},
+					{
+						"start": 31.68,
+						"value": "E♭ major"
+					},
+					{
+						"start": 40.56,
+						"value": "A♭ major"
+					},
+					{
+						"start": 49.02,
+						"value": "C minor"
+					},
+					{
+						"start": 98.92,
+						"value": "E♭ major"
+					},
+					{
+						"start": 107.8,
+						"value": "A♭ major"
+					},
+					{
+						"start": 116.26,
+						"value": "C minor"
+					},
+					{
+						"start": 166.52,
+						"value": "E♭ major"
+					},
+					{
+						"start": 175.44,
+						"value": "A♭ major"
+					},
+					{
+						"start": 184,
+						"value": "C minor"
+					},
+					{
+						"start": 217.16,
+						"value": "C major"
+					},
+					{
+						"start": 239.62,
+						"value": "F major"
+					},
+					{
+						"start": 250,
+						"value": "C major"
+					},
+					{
+						"start": 283.28,
+						"value": "C minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 49.02,
+						"value": "C minor"
+					},
+					{
+						"start": 116.26,
+						"value": "C minor"
+					},
+					{
+						"start": 184,
+						"value": "C minor"
+					},
+					{
+						"start": 217.16,
+						"value": "C major"
+					},
+					{
+						"start": 250,
+						"value": "C major"
+					},
+					{
+						"start": 283.28,
+						"value": "C minor"
+					}
+				],
+				"boundaries": [
+					31.14,
+					31.68,
+					40.56,
+					49.02,
+					98.36,
+					98.92,
+					107.8,
+					116.26,
+					165.94,
+					166.52,
+					175.44,
+					184,
+					217.16,
+					238.96,
+					239.62,
+					250,
+					283.28
+				]
+			},
+			"sha256": "9da92358ea32c836dba3f3fd5555c11b53576da99d2a6fa38310040c3bebcd67"
+		},
+		{
+			"id": "swd-01_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-01_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-01_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-01_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 325.32897959183674,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					},
+					{
+						"start": 33.68,
+						"value": "E♭ major"
+					},
+					{
+						"start": 43.4,
+						"value": "A♭ major"
+					},
+					{
+						"start": 53,
+						"value": "C minor"
+					},
+					{
+						"start": 107.72,
+						"value": "E♭ major"
+					},
+					{
+						"start": 117.44,
+						"value": "A♭ major"
+					},
+					{
+						"start": 126.78,
+						"value": "C minor"
+					},
+					{
+						"start": 179.86,
+						"value": "E♭ major"
+					},
+					{
+						"start": 189.6,
+						"value": "A♭ major"
+					},
+					{
+						"start": 199,
+						"value": "C minor"
+					},
+					{
+						"start": 234.76,
+						"value": "C major"
+					},
+					{
+						"start": 256.08,
+						"value": "F major"
+					},
+					{
+						"start": 266.52,
+						"value": "C major"
+					},
+					{
+						"start": 301.68,
+						"value": "C minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 53,
+						"value": "C minor"
+					},
+					{
+						"start": 126.78,
+						"value": "C minor"
+					},
+					{
+						"start": 199,
+						"value": "C minor"
+					},
+					{
+						"start": 234.76,
+						"value": "C major"
+					},
+					{
+						"start": 266.52,
+						"value": "C major"
+					},
+					{
+						"start": 301.68,
+						"value": "C minor"
+					}
+				],
+				"boundaries": [
+					33.14,
+					33.68,
+					43.4,
+					53,
+					107.12,
+					107.72,
+					117.44,
+					126.78,
+					179.28,
+					179.86,
+					189.6,
+					199,
+					234.76,
+					255.42,
+					256.08,
+					266.52,
+					301.68
+				]
+			},
+			"sha256": "25eaac73f5547fd01143cab21d6107b4ca46d450d29b4d1d567af7e979f3ce1c"
+		},
+		{
+			"id": "swd-02_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-02_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-02_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-02_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 101.1461224489796,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					},
+					{
+						"start": 18.94,
+						"value": "B♭ major"
+					},
+					{
+						"start": 22.66,
+						"value": "D minor"
+					},
+					{
+						"start": 32.6,
+						"value": "C minor"
+					},
+					{
+						"start": 42.26,
+						"value": "G minor"
+					},
+					{
+						"start": 54.48,
+						"value": "E♭ major"
+					},
+					{
+						"start": 58.4,
+						"value": "G major"
+					},
+					{
+						"start": 61.26,
+						"value": "G minor"
+					},
+					{
+						"start": 75.06,
+						"value": "E♭ major"
+					},
+					{
+						"start": 79.08,
+						"value": "F minor"
+					},
+					{
+						"start": 82.84,
+						"value": "G major"
+					},
+					{
+						"start": 86.56,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					18.94,
+					21.84,
+					22.66,
+					32.6,
+					38.86,
+					42.26,
+					54.48,
+					58.4,
+					61.26,
+					61.4,
+					75.06,
+					78.16,
+					79.08,
+					82.84,
+					86.56
+				]
+			},
+			"sha256": "266a06f53bc1797dc95d42ee1c0653594bbc01fa7121d9373868d98698e01454"
+		},
+		{
+			"id": "swd-02_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-02_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-02_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-02_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 95.6604081632653,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					},
+					{
+						"start": 17.82,
+						"value": "B♭ major"
+					},
+					{
+						"start": 21.32,
+						"value": "D minor"
+					},
+					{
+						"start": 31.46,
+						"value": "C minor"
+					},
+					{
+						"start": 42.04,
+						"value": "G minor"
+					},
+					{
+						"start": 52.86,
+						"value": "E♭ major"
+					},
+					{
+						"start": 56.72,
+						"value": "G major"
+					},
+					{
+						"start": 59.54,
+						"value": "G minor"
+					},
+					{
+						"start": 74.32,
+						"value": "E♭ major"
+					},
+					{
+						"start": 78.24,
+						"value": "F minor"
+					},
+					{
+						"start": 81.9,
+						"value": "G major"
+					},
+					{
+						"start": 85.78,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					17.82,
+					20.48,
+					21.32,
+					31.46,
+					37.82,
+					42.04,
+					52.86,
+					56.72,
+					59.54,
+					59.68,
+					74.32,
+					77.34,
+					78.24,
+					81.9,
+					85.62,
+					85.78
+				]
+			},
+			"sha256": "ad9585af02410791944f75228451bfb2e91c85c1ad46652cacc06a6defb452d2"
+		},
+		{
+			"id": "swd-03_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-03_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-03_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-03_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 150.32598639455782,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 37.26,
+						"value": "F major"
+					},
+					{
+						"start": 51.94,
+						"value": "D minor"
+					},
+					{
+						"start": 63.72,
+						"value": "F minor"
+					},
+					{
+						"start": 78.64,
+						"value": "F major"
+					},
+					{
+						"start": 113.38,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 78.64,
+						"value": "F major"
+					},
+					{
+						"start": 113.38,
+						"value": "D minor"
+					}
+				],
+				"boundaries": [
+					29.02,
+					32.2,
+					37.26,
+					50.04,
+					51.94,
+					63.72,
+					78.64,
+					89.02,
+					89.84,
+					104.36,
+					104.78,
+					113.38,
+					114.18,
+					123.48
+				]
+			},
+			"sha256": "38ad19597643dcf67195fd6137069b8b7b57fc1dd23e0d5d7db83bb4d3e8e721"
+		},
+		{
+			"id": "swd-03_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-03_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-03_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-03_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 137.16897959183675,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 36.8,
+						"value": "F♯ major"
+					},
+					{
+						"start": 50.44,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 60.22,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 72.32,
+						"value": "F♯ major"
+					},
+					{
+						"start": 106.5,
+						"value": "E♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 72.32,
+						"value": "F♯ major"
+					},
+					{
+						"start": 106.5,
+						"value": "E♭ minor"
+					}
+				],
+				"boundaries": [
+					28.54,
+					31.82,
+					36.8,
+					48.84,
+					50.44,
+					60.22,
+					72.32,
+					82.04,
+					82.7,
+					96.78,
+					97.42,
+					106.5,
+					107.24,
+					116
+				]
+			},
+			"sha256": "221dec16dff965de76541066b576f2b166ee66d2d4fa82dad8c71ca0eba79e51"
+		},
+		{
+			"id": "swd-04_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-04_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-04_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-04_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 178.60789115646259,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					},
+					{
+						"start": 30.98,
+						"value": "C major"
+					},
+					{
+						"start": 35,
+						"value": "E minor"
+					},
+					{
+						"start": 47.06,
+						"value": "A minor"
+					},
+					{
+						"start": 66.82,
+						"value": "F major"
+					},
+					{
+						"start": 98.72,
+						"value": "A minor"
+					},
+					{
+						"start": 121.42,
+						"value": "C major"
+					},
+					{
+						"start": 125.7,
+						"value": "E minor"
+					},
+					{
+						"start": 137.96,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 66.82,
+						"value": "F major"
+					},
+					{
+						"start": 98.72,
+						"value": "A minor"
+					},
+					{
+						"start": 137.96,
+						"value": "A minor"
+					}
+				],
+				"boundaries": [
+					29.36,
+					30.98,
+					34.6,
+					35,
+					40.62,
+					47.06,
+					66.82,
+					90.54,
+					90.94,
+					98.72,
+					119.84,
+					121.42,
+					125.32,
+					125.7,
+					131.42,
+					137.96
+				]
+			},
+			"sha256": "f73d160ea17b9216eee9774b1e7dd77b0acabfe841a6aae6681704821f7990b3"
+		},
+		{
+			"id": "swd-04_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-04_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-04_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-04_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 159.84326530612245,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 28.76,
+						"value": "C♯ major"
+					},
+					{
+						"start": 32.64,
+						"value": "F minor"
+					},
+					{
+						"start": 43.74,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 62.32,
+						"value": "F♯ major"
+					},
+					{
+						"start": 88.5,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 109.28,
+						"value": "C♯ major"
+					},
+					{
+						"start": 113.2,
+						"value": "F minor"
+					},
+					{
+						"start": 124.38,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 62.32,
+						"value": "F♯ major"
+					},
+					{
+						"start": 88.5,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 124.38,
+						"value": "B♭ minor"
+					}
+				],
+				"boundaries": [
+					27.32,
+					28.76,
+					32.3,
+					32.64,
+					37.52,
+					43.74,
+					62.32,
+					81.92,
+					82.34,
+					88.5,
+					107.74,
+					109.28,
+					112.88,
+					113.2,
+					118.12,
+					124.38
+				]
+			},
+			"sha256": "37c5ff52bdf42a366f18df1f8f83cf720da0ddc88cc161883c873b0d455eef02"
+		},
+		{
+			"id": "swd-05_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-05_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-05_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-05_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 274.4134240362812,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					},
+					{
+						"start": 80.26,
+						"value": "E minor"
+					},
+					{
+						"start": 116.48,
+						"value": "E major"
+					},
+					{
+						"start": 148.28,
+						"value": "E minor"
+					},
+					{
+						"start": 165.66,
+						"value": "E major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 80.26,
+						"value": "E minor"
+					},
+					{
+						"start": 116.48,
+						"value": "E major"
+					},
+					{
+						"start": 165.66,
+						"value": "E major"
+					}
+				],
+				"boundaries": [
+					80.26,
+					116.48,
+					148.28,
+					165.66
+				]
+			},
+			"sha256": "1bf43ae0bdd8f83746073274be6a2dcde8df60459b39536eebdc048c61328683"
+		},
+		{
+			"id": "swd-05_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-05_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-05_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-05_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 289.43673469387755,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 85.58,
+						"value": "D minor"
+					},
+					{
+						"start": 126.06,
+						"value": "D major"
+					},
+					{
+						"start": 158.32,
+						"value": "D minor"
+					},
+					{
+						"start": 175.74,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 85.58,
+						"value": "D minor"
+					},
+					{
+						"start": 126.06,
+						"value": "D major"
+					},
+					{
+						"start": 175.74,
+						"value": "D major"
+					}
+				],
+				"boundaries": [
+					85.58,
+					126.06,
+					158.32,
+					175.74
+				]
+			},
+			"sha256": "c3f6b74d14ab7797bc640ad95c54ffe8689b779ccd01ea4c718d04011fcbc991"
+		},
+		{
+			"id": "swd-06_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-06_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-06_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-06_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 259.59909297052155,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 66.1,
+						"value": "F major"
+					},
+					{
+						"start": 103.94,
+						"value": "D minor"
+					},
+					{
+						"start": 181.86,
+						"value": "F major"
+					},
+					{
+						"start": 224.98,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 66.1,
+						"value": "F major"
+					},
+					{
+						"start": 103.94,
+						"value": "D minor"
+					},
+					{
+						"start": 181.86,
+						"value": "F major"
+					},
+					{
+						"start": 224.98,
+						"value": "D minor"
+					}
+				],
+				"boundaries": [
+					66.1,
+					66.3,
+					103.94,
+					181.86,
+					182.06,
+					224.98
+				]
+			},
+			"sha256": "0cdb8843edfce5eb4b97e160282a124ed203db0bd2fa518e59c5a358c2121cc0"
+		},
+		{
+			"id": "swd-06_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-06_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-06_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-06_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 240.43102040816328,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 65.12,
+						"value": "F major"
+					},
+					{
+						"start": 101.56,
+						"value": "D minor"
+					},
+					{
+						"start": 173.86,
+						"value": "F major"
+					},
+					{
+						"start": 212.92,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 65.12,
+						"value": "F major"
+					},
+					{
+						"start": 101.56,
+						"value": "D minor"
+					},
+					{
+						"start": 173.86,
+						"value": "F major"
+					},
+					{
+						"start": 212.92,
+						"value": "D minor"
+					}
+				],
+				"boundaries": [
+					65.12,
+					65.34,
+					101.56,
+					173.86,
+					173.98,
+					212.92
+				]
+			},
+			"sha256": "8ad51b0ab4bc1b7f573cf5e79fb61954fee67c5b51b46a6506df3fe748aa89a3"
+		},
+		{
+			"id": "swd-07_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-07_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-07_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-07_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 187.33859410430838,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 18.46,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 53.62,
+						"value": "D major"
+					},
+					{
+						"start": 79.52,
+						"value": "E minor"
+					},
+					{
+						"start": 99.48,
+						"value": "D minor"
+					},
+					{
+						"start": 109.12,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 117.32,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 131.06,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 18.46,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 53.62,
+						"value": "D major"
+					},
+					{
+						"start": 131.06,
+						"value": "D minor"
+					}
+				],
+				"boundaries": [
+					18.46,
+					18.96,
+					28.52,
+					40.14,
+					40.64,
+					50.82,
+					53.62,
+					79.52,
+					94.86,
+					99.48,
+					109.12,
+					117.32,
+					126.58,
+					131.06,
+					135.5,
+					140.28,
+					148.38,
+					149.96,
+					154.06,
+					158.62
+				]
+			},
+			"sha256": "c0e5a9994e057c21bf63d617f4d13e279887fa613e81a29879e71aefe79665af"
+		},
+		{
+			"id": "swd-07_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-07_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-07_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-07_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 190.56326530612245,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 20.66,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 58.7,
+						"value": "D major"
+					},
+					{
+						"start": 84.26,
+						"value": "E minor"
+					},
+					{
+						"start": 105.86,
+						"value": "D minor"
+					},
+					{
+						"start": 116.42,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 124.82,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 139.24,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 20.66,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 58.7,
+						"value": "D major"
+					},
+					{
+						"start": 84.26,
+						"value": "E minor"
+					},
+					{
+						"start": 139.24,
+						"value": "D minor"
+					}
+				],
+				"boundaries": [
+					20.66,
+					21.46,
+					31.54,
+					43.96,
+					44.78,
+					55.7,
+					58.7,
+					84.26,
+					99.1,
+					105.86,
+					116.42,
+					124.82,
+					134.46,
+					139.24,
+					143.76,
+					149.06,
+					157.38,
+					159.16,
+					163.6,
+					168.24
+				]
+			},
+			"sha256": "1075520038058d97a62ca8c7334559b3acd197cfbccf6d0981aa4c7930a22c32"
+		},
+		{
+			"id": "swd-08_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-08_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-08_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-08_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 123.39083900226757,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 40.08,
+						"value": "F major"
+					},
+					{
+						"start": 84.38,
+						"value": "F minor"
+					},
+					{
+						"start": 100.78,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 40.08,
+						"value": "F major"
+					},
+					{
+						"start": 100.78,
+						"value": "F major"
+					}
+				],
+				"boundaries": [
+					17.96,
+					19.44,
+					22.38,
+					23.68,
+					29.4,
+					38.96,
+					39.48,
+					40.08,
+					82.52,
+					82.88,
+					84.38,
+					87.48,
+					88.98,
+					92.06,
+					93.88,
+					99.56,
+					100.78
+				]
+			},
+			"sha256": "b60f82f85664d45d3e9433fd4b95a3dc3e61522e38312b49b4f1629ab198cace"
+		},
+		{
+			"id": "swd-08_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-08_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-08_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-08_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 114.07673469387755,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 39.08,
+						"value": "F major"
+					},
+					{
+						"start": 78.9,
+						"value": "F minor"
+					},
+					{
+						"start": 94.24,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 39.08,
+						"value": "F major"
+					}
+				],
+				"boundaries": [
+					18.24,
+					19.82,
+					22.62,
+					23.94,
+					29.58,
+					38.18,
+					38.48,
+					39.08,
+					77.22,
+					77.52,
+					78.9,
+					81.54,
+					82.98,
+					85.84,
+					87.5,
+					92.88,
+					94.24
+				]
+			},
+			"sha256": "8e810008a73f727477741ac8d749ba48dd205976e7835fc7f41f67a81c08b82c"
+		},
+		{
+			"id": "swd-09_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-09_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-09_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-09_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 132.5859410430839,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": [
+					54.76,
+					65.12,
+					76.04,
+					93.56
+				]
+			},
+			"sha256": "441a75bfc5bfaed61897a84fd842e5dcbffbbc99b31b79e168a15239471b3de0"
+		},
+		{
+			"id": "swd-09_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-09_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-09_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-09_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 146.5469387755102,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": [
+					61.34,
+					74.04,
+					87.38,
+					106.44
+				]
+			},
+			"sha256": "2fbee69b5b35701bc105fbc568e6351d9397757514c8db80f67ddd205e84ba92"
+		},
+		{
+			"id": "swd-10_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-10_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-10_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-10_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 195.65133786848074,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					},
+					{
+						"start": 36.4,
+						"value": "D major"
+					},
+					{
+						"start": 55.04,
+						"value": "B minor"
+					},
+					{
+						"start": 118.66,
+						"value": "D major"
+					},
+					{
+						"start": 137.62,
+						"value": "B minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 55.04,
+						"value": "B minor"
+					},
+					{
+						"start": 137.62,
+						"value": "B minor"
+					}
+				],
+				"boundaries": [
+					33.6,
+					36.4,
+					41.5,
+					55.04,
+					115.88,
+					118.66,
+					123.52,
+					137.62
+				]
+			},
+			"sha256": "f10a6d149917eee90fdbedd1cd1c6e200d41d19fa342c8b5936280610035000e"
+		},
+		{
+			"id": "swd-10_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-10_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-10_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-10_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 180.92408163265307,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 35.22,
+						"value": "C♯ major"
+					},
+					{
+						"start": 52.22,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 114.72,
+						"value": "C♯ major"
+					},
+					{
+						"start": 131.24,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 52.22,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 131.24,
+						"value": "B♭ minor"
+					}
+				],
+				"boundaries": [
+					32.66,
+					35.22,
+					39.72,
+					52.22,
+					112,
+					114.72,
+					119.24,
+					131.24
+				]
+			},
+			"sha256": "dc6427630380d662c4f45829973809705bdc5bec86a57da0b00f1b11041edbcb"
+		},
+		{
+			"id": "swd-11_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-11_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-11_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-11_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 254.58358276643992,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 40.52,
+						"value": "G minor"
+					},
+					{
+						"start": 54.42,
+						"value": "G major"
+					},
+					{
+						"start": 163.02,
+						"value": "G minor"
+					},
+					{
+						"start": 177.88,
+						"value": "G major"
+					},
+					{
+						"start": 217.2,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 54.42,
+						"value": "G major"
+					},
+					{
+						"start": 177.88,
+						"value": "G major"
+					},
+					{
+						"start": 217.2,
+						"value": "G minor"
+					}
+				],
+				"boundaries": [
+					30.52,
+					40.52,
+					40.82,
+					54.42,
+					90.78,
+					90.98,
+					118.78,
+					153.14,
+					163.02,
+					163.32,
+					177.88,
+					217.2,
+					217.36,
+					217.7
+				]
+			},
+			"sha256": "e4559081a0298d9e81d1d1dbe6ff935aad90c55d1476de9f3976ec73a6b85277"
+		},
+		{
+			"id": "swd-11_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-11_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-11_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-11_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 237.63591836734693,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 40.26,
+						"value": "G minor"
+					},
+					{
+						"start": 51.8,
+						"value": "G major"
+					},
+					{
+						"start": 153.78,
+						"value": "G minor"
+					},
+					{
+						"start": 165.26,
+						"value": "G major"
+					},
+					{
+						"start": 198.72,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 51.8,
+						"value": "G major"
+					},
+					{
+						"start": 165.26,
+						"value": "G major"
+					},
+					{
+						"start": 198.72,
+						"value": "G minor"
+					}
+				],
+				"boundaries": [
+					30.3,
+					40.26,
+					40.38,
+					51.8,
+					84.58,
+					84.78,
+					113.76,
+					146.32,
+					153.78,
+					154.02,
+					165.26,
+					198.72,
+					198.88,
+					199.22
+				]
+			},
+			"sha256": "d224235911209fa45165306b122fd0e31496ee4ca1b820151ed00d42f63e87c8"
+		},
+		{
+			"id": "swd-12_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-12_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-12_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-12_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 158.33687074829933,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": [
+					89.74,
+					97.18,
+					127.06,
+					135.76
+				]
+			},
+			"sha256": "57e270845331517588cc00c548c2eb7348f737619fbe51443870aefc51cf6ef0"
+		},
+		{
+			"id": "swd-12_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-12_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-12_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-12_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 147.04326530612244,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": [
+					87.28,
+					93.7,
+					124.56,
+					131.38
+				]
+			},
+			"sha256": "c69dbf30f0a2ff975508184651683472f7bef48423cb183601a83d6ce41d43fa"
+		},
+		{
+			"id": "swd-13_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-13_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-13_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-13_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 107.46195011337869,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					},
+					{
+						"start": 13.3,
+						"value": "B♭ major"
+					},
+					{
+						"start": 23.94,
+						"value": "C major"
+					},
+					{
+						"start": 27.94,
+						"value": "B♭ major"
+					},
+					{
+						"start": 40.28,
+						"value": "C major"
+					},
+					{
+						"start": 61.66,
+						"value": "B♭ major"
+					},
+					{
+						"start": 72.28,
+						"value": "C major"
+					},
+					{
+						"start": 76.42,
+						"value": "B♭ major"
+					},
+					{
+						"start": 88.94,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 40.28,
+						"value": "C major"
+					}
+				],
+				"boundaries": [
+					12.76,
+					13.3,
+					19.74,
+					23.94,
+					27.94,
+					40.28,
+					61.1,
+					61.66,
+					68.04,
+					72.28,
+					76.42,
+					88.94
+				]
+			},
+			"sha256": "a36add447926d21838d2d18079e0164d184a1407a2444307f815506da9f733d2"
+		},
+		{
+			"id": "swd-13_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-13_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-13_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-13_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 119.6669387755102,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					},
+					{
+						"start": 14.3,
+						"value": "B major"
+					},
+					{
+						"start": 25.9,
+						"value": "C♯ major"
+					},
+					{
+						"start": 31.34,
+						"value": "B major"
+					},
+					{
+						"start": 45.66,
+						"value": "C♯ major"
+					},
+					{
+						"start": 70.12,
+						"value": "B major"
+					},
+					{
+						"start": 81.8,
+						"value": "C♯ major"
+					},
+					{
+						"start": 87.3,
+						"value": "B major"
+					},
+					{
+						"start": 102.2,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 45.66,
+						"value": "C♯ major"
+					}
+				],
+				"boundaries": [
+					13.72,
+					14.3,
+					21.3,
+					25.9,
+					31.34,
+					45.66,
+					69.52,
+					70.12,
+					77.1,
+					81.8,
+					87.3,
+					102.2
+				]
+			},
+			"sha256": "350d0b09aa90dd20cb18e0b7ae9f91d1bb40c513b9868b98c598fdfdd0ef0b78"
+		},
+		{
+			"id": "swd-14_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-14_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-14_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-14_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 183.20544217687075,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					},
+					{
+						"start": 37.94,
+						"value": "F♯ major"
+					},
+					{
+						"start": 78.12,
+						"value": "D major"
+					},
+					{
+						"start": 108.16,
+						"value": "B minor"
+					},
+					{
+						"start": 133.12,
+						"value": "B major"
+					},
+					{
+						"start": 151.08,
+						"value": "B minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 37.94,
+						"value": "F♯ major"
+					},
+					{
+						"start": 78.12,
+						"value": "D major"
+					},
+					{
+						"start": 108.16,
+						"value": "B minor"
+					},
+					{
+						"start": 151.08,
+						"value": "B minor"
+					}
+				],
+				"boundaries": [
+					37.94,
+					65.36,
+					78.12,
+					84.98,
+					93.72,
+					108.16,
+					133.12,
+					151.08
+				]
+			},
+			"sha256": "87860702c6d868f4438e5c773b310cf3312e7507b034f0200efbde5df8ba81be"
+		},
+		{
+			"id": "swd-14_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-14_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-14_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-14_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 149.34204081632652,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 35.02,
+						"value": "F major"
+					},
+					{
+						"start": 67.34,
+						"value": "C♯ major"
+					},
+					{
+						"start": 99.22,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 119.96,
+						"value": "B♭ major"
+					},
+					{
+						"start": 131.76,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 35.02,
+						"value": "F major"
+					},
+					{
+						"start": 67.34,
+						"value": "C♯ major"
+					},
+					{
+						"start": 99.22,
+						"value": "B♭ minor"
+					}
+				],
+				"boundaries": [
+					35.02,
+					55.36,
+					67.34,
+					74.56,
+					81.94,
+					99.22,
+					119.96,
+					131.76
+				]
+			},
+			"sha256": "0ea1b76249e52ec3c517dcca0302e2a7687afcfff6f6097a5493db917cdc5f3f"
+		},
+		{
+			"id": "swd-15_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-15_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-15_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-15_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 124.27319727891157,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					},
+					{
+						"start": 29.68,
+						"value": "D major"
+					},
+					{
+						"start": 50.6,
+						"value": "E major"
+					},
+					{
+						"start": 60.5,
+						"value": "B minor"
+					},
+					{
+						"start": 74.28,
+						"value": "E minor"
+					},
+					{
+						"start": 99.02,
+						"value": "B minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 29.68,
+						"value": "D major"
+					},
+					{
+						"start": 74.28,
+						"value": "E minor"
+					},
+					{
+						"start": 99.02,
+						"value": "B minor"
+					}
+				],
+				"boundaries": [
+					29.68,
+					31,
+					32.54,
+					46.32,
+					50.6,
+					59.36,
+					60.5,
+					74.28,
+					99.02
+				]
+			},
+			"sha256": "a98b5ec61dd0ca1b0aa9b09581ae2241fae4f88e90f27cde2cbdf39ba4f03207"
+		},
+		{
+			"id": "swd-15_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-15_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-15_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-15_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 116.84571428571428,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 28.76,
+						"value": "C♯ major"
+					},
+					{
+						"start": 48.54,
+						"value": "E♭ major"
+					},
+					{
+						"start": 58.12,
+						"value": "B♭ minor"
+					},
+					{
+						"start": 71.44,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 95.7,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 71.44,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 95.7,
+						"value": "B♭ minor"
+					}
+				],
+				"boundaries": [
+					28.76,
+					30.04,
+					31.26,
+					44.28,
+					48.54,
+					56.94,
+					58.12,
+					71.44,
+					95.7
+				]
+			},
+			"sha256": "3d6819ddc128773c091ca023795df57a5b1eaa31f45dcc1fa4f87a25fc1141a5"
+		},
+		{
+			"id": "swd-16_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-16_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-16_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-16_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 138.48380952380953,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 57.32,
+						"value": "D minor"
+					},
+					{
+						"start": 79.26,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 57.32,
+						"value": "D minor"
+					},
+					{
+						"start": 79.26,
+						"value": "D major"
+					}
+				],
+				"boundaries": [
+					27.9,
+					42.88,
+					53.44,
+					57.32,
+					79.26
+				]
+			},
+			"sha256": "edec8163f348f0a31b0e62eec56d9d8de459b59da6f20fac3142dfeb7bc19b67"
+		},
+		{
+			"id": "swd-16_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-16_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-16_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-16_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 113.13632653061225,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					},
+					{
+						"start": 49.8,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 69.62,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 69.62,
+						"value": "C♯ major"
+					}
+				],
+				"boundaries": [
+					24.48,
+					37.54,
+					45.98,
+					49.8,
+					69.62
+				]
+			},
+			"sha256": "ec4f5ee7fb942161c315e5c574ee05a2327a5b8cf2ac7b6d75d8260ba8dd81b8"
+		},
+		{
+			"id": "swd-17_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-17_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-17_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-17_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 197.74113378684808,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 66.9,
+						"value": "G major"
+					},
+					{
+						"start": 113.7,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 66.9,
+						"value": "G major"
+					},
+					{
+						"start": 113.7,
+						"value": "D major"
+					}
+				],
+				"boundaries": [
+					48.74,
+					57.7,
+					66.2,
+					66.9,
+					93.54,
+					113.7,
+					130.98,
+					138.8,
+					153.02,
+					160.42
+				]
+			},
+			"sha256": "a9edb9039320cb54e8dc9e3a16cd0d4f8560d514506371dac8160250cc3368ba"
+		},
+		{
+			"id": "swd-17_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-17_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-17_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-17_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 190.53714285714287,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					},
+					{
+						"start": 75.24,
+						"value": "F major"
+					},
+					{
+						"start": 115.44,
+						"value": "C major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 75.24,
+						"value": "F major"
+					},
+					{
+						"start": 115.44,
+						"value": "C major"
+					}
+				],
+				"boundaries": [
+					59.3,
+					67.72,
+					74.98,
+					75.24,
+					96.86,
+					115.44,
+					134.22,
+					142.14,
+					154.14,
+					161.36
+				]
+			},
+			"sha256": "091e147af152792d29791dbb689e1f0bd396df192107c9edab10b3ca29de4125"
+		},
+		{
+			"id": "swd-18_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-18_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-18_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-18_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 47.64734693877551,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 19.26,
+						"value": "B♭ major"
+					},
+					{
+						"start": 29.4,
+						"value": "D minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					19.26,
+					29.4
+				]
+			},
+			"sha256": "8d9997336ddd0512a84021c67f826a0b7569c68ad04728db86b0238f52aeb211"
+		},
+		{
+			"id": "swd-18_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-18_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-18_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-18_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 44.06857142857143,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					},
+					{
+						"start": 20.54,
+						"value": "A♭ major"
+					},
+					{
+						"start": 29.62,
+						"value": "C minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					20.54,
+					29.62
+				]
+			},
+			"sha256": "c7585426b29da7cdaf5b777b10fdf0b331ce87501b777179295ae174206c5617"
+		},
+		{
+			"id": "swd-19_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-19_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-19_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-19_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 70.91374149659863,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					},
+					{
+						"start": 31.44,
+						"value": "A minor"
+					},
+					{
+						"start": 34.36,
+						"value": "E major"
+					},
+					{
+						"start": 44.98,
+						"value": "A major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 44.98,
+						"value": "A major"
+					}
+				],
+				"boundaries": [
+					31.44,
+					34.36,
+					44.98
+				]
+			},
+			"sha256": "ab15ac2b9ec1b9de05d4ef7c3e9d78effc4d1fcbce826017ffc3da8d1ec68454"
+		},
+		{
+			"id": "swd-19_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-19_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-19_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-19_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 73.6130612244898,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 34.44,
+						"value": "G minor"
+					},
+					{
+						"start": 37.7,
+						"value": "D major"
+					},
+					{
+						"start": 49.08,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 49.08,
+						"value": "G major"
+					}
+				],
+				"boundaries": [
+					34.44,
+					37.7,
+					49.08
+				]
+			},
+			"sha256": "f0072bbe7128aef1cae26a55876f1d44de451bee860c3a078ac58c379af1dd9e"
+		},
+		{
+			"id": "swd-20_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-20_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-20_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-20_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 242.7414058956916,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 38.54,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 49.62,
+						"value": "F minor"
+					},
+					{
+						"start": 57.58,
+						"value": "F major"
+					},
+					{
+						"start": 87.84,
+						"value": "A major"
+					},
+					{
+						"start": 109.44,
+						"value": "F minor"
+					},
+					{
+						"start": 133.48,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 144.2,
+						"value": "F minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 57.58,
+						"value": "F major"
+					},
+					{
+						"start": 87.84,
+						"value": "A major"
+					},
+					{
+						"start": 109.44,
+						"value": "F minor"
+					},
+					{
+						"start": 144.2,
+						"value": "F minor"
+					}
+				],
+				"boundaries": [
+					33.42,
+					38.54,
+					43.2,
+					49.62,
+					56.8,
+					57.58,
+					72.16,
+					72.86,
+					87.84,
+					98.18,
+					109.44,
+					127.98,
+					133.48,
+					138.24,
+					144.2
+				]
+			},
+			"sha256": "da0d5182cf6f0366e5a3878889ac1795cc88cb6c1c029ffa5fa7d7e8af15f2c3"
+		},
+		{
+			"id": "swd-20_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-20_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-20_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-20_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 232.75102040816327,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 37.44,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 47.68,
+						"value": "F minor"
+					},
+					{
+						"start": 55.62,
+						"value": "F major"
+					},
+					{
+						"start": 84.8,
+						"value": "A major"
+					},
+					{
+						"start": 106.92,
+						"value": "F minor"
+					},
+					{
+						"start": 130.56,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 140.76,
+						"value": "F minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 55.62,
+						"value": "F major"
+					},
+					{
+						"start": 84.8,
+						"value": "A major"
+					},
+					{
+						"start": 106.92,
+						"value": "F minor"
+					},
+					{
+						"start": 140.76,
+						"value": "F minor"
+					}
+				],
+				"boundaries": [
+					32.1,
+					37.44,
+					41.84,
+					47.68,
+					54.84,
+					55.62,
+					69.62,
+					70.28,
+					84.8,
+					95.1,
+					106.92,
+					124.84,
+					130.56,
+					135.2,
+					140.76
+				]
+			},
+			"sha256": "7d92a2998a8b0c712b39d07e537b4c1904fa3cac58197b2f5c5a9b18394681e3"
+		},
+		{
+			"id": "swd-21_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-21_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-21_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-21_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 221.1932879818594,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					},
+					{
+						"start": 119.9,
+						"value": "B♭ major"
+					},
+					{
+						"start": 154.86,
+						"value": "A♭ major"
+					},
+					{
+						"start": 175.14,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 119.9,
+						"value": "B♭ major"
+					},
+					{
+						"start": 154.86,
+						"value": "A♭ major"
+					},
+					{
+						"start": 175.14,
+						"value": "F major"
+					}
+				],
+				"boundaries": [
+					119.9,
+					150.38,
+					154.86,
+					168.56,
+					175.14,
+					188.48
+				]
+			},
+			"sha256": "b85122fad3885f44dca6c819194505afa42f7d485b1e718b1b28be4ec518cd51"
+		},
+		{
+			"id": "swd-21_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-21_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-21_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-21_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 239.80408163265307,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					},
+					{
+						"start": 128.82,
+						"value": "A♭ major"
+					},
+					{
+						"start": 167.96,
+						"value": "F♯ major"
+					},
+					{
+						"start": 191.06,
+						"value": "E♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 128.82,
+						"value": "A♭ major"
+					},
+					{
+						"start": 167.96,
+						"value": "F♯ major"
+					},
+					{
+						"start": 191.06,
+						"value": "E♭ major"
+					}
+				],
+				"boundaries": [
+					128.82,
+					163.08,
+					167.96,
+					183.2,
+					191.06,
+					205.76
+				]
+			},
+			"sha256": "0414dcd810cca656d225c4b6a0baa31fe6dbf6e2f3902352aa66c945dd76eb3d"
+		},
+		{
+			"id": "swd-22_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-22_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-22_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-22_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 79.6908843537415,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 17.48,
+						"value": "F♯ major"
+					},
+					{
+						"start": 21.84,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 38.94,
+						"value": "F♯ major"
+					},
+					{
+						"start": 43.48,
+						"value": "C♯ major"
+					},
+					{
+						"start": 60.02,
+						"value": "A major"
+					},
+					{
+						"start": 63.14,
+						"value": "F♯ major"
+					},
+					{
+						"start": 69.68,
+						"value": "F♯ minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					17.48,
+					21.84,
+					38.94,
+					43.48,
+					58.88,
+					60.02,
+					63.14,
+					69.68
+				]
+			},
+			"sha256": "9a5d878402061822b031489c2de6fce42b60218573513bbb95889d6e05d7e8eb"
+		},
+		{
+			"id": "swd-22_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-22_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-22_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-22_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 74.63183673469388,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 16.8,
+						"value": "F major"
+					},
+					{
+						"start": 21.42,
+						"value": "F minor"
+					},
+					{
+						"start": 37.26,
+						"value": "F major"
+					},
+					{
+						"start": 41.64,
+						"value": "C major"
+					},
+					{
+						"start": 57.7,
+						"value": "A♭ major"
+					},
+					{
+						"start": 60.9,
+						"value": "F major"
+					},
+					{
+						"start": 67.34,
+						"value": "F minor"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [],
+				"boundaries": [
+					16.8,
+					21.42,
+					37.26,
+					41.64,
+					56.62,
+					57.7,
+					60.9,
+					67.34
+				]
+			},
+			"sha256": "a44fb0be0d69820f67e143ee5b9d88d6b48120e6a8c4be1c2fde86d75f7b2601"
+		},
+		{
+			"id": "swd-23_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-23_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-23_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-23_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 189.14975056689343,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 51.92,
+						"value": "E minor"
+					},
+					{
+						"start": 86.34,
+						"value": "G minor"
+					},
+					{
+						"start": 103.82,
+						"value": "B♭ major"
+					},
+					{
+						"start": 121.42,
+						"value": "G minor"
+					},
+					{
+						"start": 140.7,
+						"value": "G major"
+					},
+					{
+						"start": 154.56,
+						"value": "E minor"
+					},
+					{
+						"start": 167.36,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 51.92,
+						"value": "E minor"
+					},
+					{
+						"start": 167.36,
+						"value": "G major"
+					}
+				],
+				"boundaries": [
+					51.92,
+					86.34,
+					103.82,
+					107.42,
+					121.42,
+					140.7,
+					154.56,
+					167.36
+				]
+			},
+			"sha256": "bbafff561a0c10ceca713f737561c696c4f36514b0b5c50d4ed311fd899d8ed1"
+		},
+		{
+			"id": "swd-23_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-23_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-23_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-23_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 178.39020408163265,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 50.44,
+						"value": "E minor"
+					},
+					{
+						"start": 81.48,
+						"value": "G minor"
+					},
+					{
+						"start": 97.24,
+						"value": "B♭ major"
+					},
+					{
+						"start": 112.26,
+						"value": "G minor"
+					},
+					{
+						"start": 133.22,
+						"value": "G major"
+					},
+					{
+						"start": 147.54,
+						"value": "E minor"
+					},
+					{
+						"start": 158.64,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 50.44,
+						"value": "E minor"
+					},
+					{
+						"start": 112.26,
+						"value": "G minor"
+					}
+				],
+				"boundaries": [
+					50.44,
+					81.48,
+					97.24,
+					100.34,
+					112.26,
+					133.22,
+					147.54,
+					158.64
+				]
+			},
+			"sha256": "1a325a74fe9ee073bc38e343c244ed3891facf2b1c797ececd5174d2f0796825"
+		},
+		{
+			"id": "swd-24_HU33",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-24_HU33.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-24_HU33.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-24_HU33/0.32000.f32le.raw"
+			],
+			"durationSec": 188.08163265306123,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": []
+			},
+			"sha256": "431d3eb39627c3110f3a716809ee18f8e2f1df80d09cd2cdb38d86101ab857ee"
+		},
+		{
+			"id": "swd-24_SC06",
+			"group": "winterreise",
+			"truthKind": "typed",
+			"truthSource": "Schubert Winterreise Dataset v2.1, ann_audio_localkey-ann1..3/Schubert_D911-24_SC06.csv",
+			"mix22": "corpus-study38/winterreise/raw/Schubert_D911-24_SC06.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/real/swd-24_SC06/0.32000.f32le.raw"
+			],
+			"durationSec": 207.80408163265307,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": [],
+				"boundaries": []
+			},
+			"sha256": "f2b7e00d5bccd00a21a46e6da495669f1ac4851366e5e6dee82bccb6a2eed72c"
+		},
+		{
+			"id": "s53-fifth-voice-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class fifth-voice)",
+			"mix22": "corpus-study53/synth/s53-fifth-voice-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-fifth-voice-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 101,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "fifth-voice",
+				"chart": [
+					"D",
+					"A",
+					"G",
+					"D",
+					"D",
+					"A",
+					"G",
+					"D",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"D",
+					"A",
+					"G",
+					"D",
+					"D",
+					"A",
+					"G",
+					"D",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"F#m",
+					"Em",
+					"D",
+					"A",
+					"G",
+					"D",
+					"D",
+					"A",
+					"G",
+					"D"
+				],
+				"bpm": 96
+			},
+			"sha256": "80ffc18d3ac445bc0683c2b91ddcb7199aad000a972586bc9da89d18f0b44fa6"
+		},
+		{
+			"id": "s53-fifth-voice-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class fifth-voice)",
+			"mix22": "corpus-study53/synth/s53-fifth-voice-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-fifth-voice-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 89.88888888888889,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "fifth-voice",
+				"chart": [
+					"F",
+					"C",
+					"Bb",
+					"F",
+					"F",
+					"C",
+					"Bb",
+					"F",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"F",
+					"C",
+					"Bb",
+					"F",
+					"F",
+					"C",
+					"Bb",
+					"F",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"Am",
+					"Gm",
+					"F",
+					"C",
+					"Bb",
+					"F",
+					"F",
+					"C",
+					"Bb",
+					"F"
+				],
+				"bpm": 108
+			},
+			"sha256": "7bd1721f8afa94c37075b41dc8d6e7bab75eb8b27c2b69d677605415305ee26c"
+		},
+		{
+			"id": "s53-fifth-voice-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class fifth-voice)",
+			"mix22": "corpus-study53/synth/s53-fifth-voice-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-fifth-voice-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 81,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "fifth-voice",
+				"chart": [
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab",
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab",
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Cm",
+					"Bbm",
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab",
+					"Ab",
+					"Eb",
+					"C#",
+					"Ab"
+				],
+				"bpm": 120
+			},
+			"sha256": "53f61ccf5a63a8a312c394a448cb8477240aead80a88630d1b816d12dfe304f7"
+		},
+		{
+			"id": "s53-fifth-voice-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class fifth-voice)",
+			"mix22": "corpus-study53/synth/s53-fifth-voice-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-fifth-voice-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-fifth-voice-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 73.72727272727272,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "fifth-voice",
+				"chart": [
+					"B",
+					"F#",
+					"E",
+					"B",
+					"B",
+					"F#",
+					"E",
+					"B",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"B",
+					"F#",
+					"E",
+					"B",
+					"B",
+					"F#",
+					"E",
+					"B",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"Ebm",
+					"C#m",
+					"B",
+					"F#",
+					"E",
+					"B",
+					"B",
+					"F#",
+					"E",
+					"B"
+				],
+				"bpm": 132
+			},
+			"sha256": "e61d754d166bf6b676eabfa30e2a11090bba8adf6f574aa1a277a575007fefe3"
+		},
+		{
+			"id": "s53-relative-tie-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class relative-tie)",
+			"mix22": "corpus-study53/synth/s53-relative-tie-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-relative-tie-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 106,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "relative-tie",
+				"chart": [
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"D"
+				],
+				"bpm": 96
+			},
+			"sha256": "1fea150c4542d6f3761a49e81508c99ce4ef5283c0b1f1b143a7355b77aa3209"
+		},
+		{
+			"id": "s53-relative-tie-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class relative-tie)",
+			"mix22": "corpus-study53/synth/s53-relative-tie-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-relative-tie-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 94.33333333333334,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "relative-tie",
+				"chart": [
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"F"
+				],
+				"bpm": 108
+			},
+			"sha256": "017cc5b21e51de26f9a3f59909c2c0ed3bbee031f3c1e5c9e54bf008863e2f4f"
+		},
+		{
+			"id": "s53-relative-tie-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class relative-tie)",
+			"mix22": "corpus-study53/synth/s53-relative-tie-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-relative-tie-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 85,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "relative-tie",
+				"chart": [
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab"
+				],
+				"bpm": 120
+			},
+			"sha256": "ffb7997cd566900692363264ce33cdb375db04e1c139c2808b8dddc5e3b8a240"
+		},
+		{
+			"id": "s53-relative-tie-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class relative-tie)",
+			"mix22": "corpus-study53/synth/s53-relative-tie-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-relative-tie-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-relative-tie-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 77.36363636363636,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "relative-tie",
+				"chart": [
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"B"
+				],
+				"bpm": 132
+			},
+			"sha256": "af6b069cc2cfac09981224f9657b2b50d03c71c334289616b552018a6a4b2885"
+		},
+		{
+			"id": "s53-one-four-vamp-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class one-four-vamp)",
+			"mix22": "corpus-study53/synth/s53-one-four-vamp-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-one-four-vamp-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 106,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "one-four-vamp",
+				"chart": [
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"G",
+					"D",
+					"D"
+				],
+				"bpm": 96
+			},
+			"sha256": "8c3cf4c7339de058c83ff3b28287a5f5c3b41e20d50011984c4cc379ab2fb22b"
+		},
+		{
+			"id": "s53-one-four-vamp-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class one-four-vamp)",
+			"mix22": "corpus-study53/synth/s53-one-four-vamp-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-one-four-vamp-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 94.33333333333334,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "one-four-vamp",
+				"chart": [
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"Bb",
+					"F",
+					"F"
+				],
+				"bpm": 108
+			},
+			"sha256": "1b764e34a10feac0a46dea934c5354af136e694ce97acf1a5e2a4207948c8387"
+		},
+		{
+			"id": "s53-one-four-vamp-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class one-four-vamp)",
+			"mix22": "corpus-study53/synth/s53-one-four-vamp-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-one-four-vamp-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 85,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "one-four-vamp",
+				"chart": [
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"C#",
+					"Ab",
+					"Ab"
+				],
+				"bpm": 120
+			},
+			"sha256": "8720dd8dc0775e9ee7d7032ce6ceb5ac80919642c57f5fc714666d30ec265ee1"
+		},
+		{
+			"id": "s53-one-four-vamp-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class one-four-vamp)",
+			"mix22": "corpus-study53/synth/s53-one-four-vamp-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-one-four-vamp-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-one-four-vamp-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 77.36363636363636,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "one-four-vamp",
+				"chart": [
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"E",
+					"B",
+					"B"
+				],
+				"bpm": 132
+			},
+			"sha256": "bca2c734f4d3109d438c9556501651723816c4bb44c25fd2c3e6d2013365f21a"
+		},
+		{
+			"id": "s53-blues-sevenths-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class blues-sevenths)",
+			"mix22": "corpus-study53/synth/s53-blues-sevenths-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-blues-sevenths-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 93.5,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "blues-sevenths",
+				"chart": [
+					"D7",
+					"G7",
+					"D7",
+					"D7",
+					"G7",
+					"G7",
+					"D7",
+					"D7",
+					"A7",
+					"G7",
+					"D7",
+					"A7",
+					"D7",
+					"G7",
+					"D7",
+					"D7",
+					"G7",
+					"G7",
+					"D7",
+					"D7",
+					"A7",
+					"G7",
+					"D7",
+					"A7",
+					"D7",
+					"G7",
+					"D7",
+					"D7",
+					"G7",
+					"G7",
+					"D7",
+					"D7",
+					"A7",
+					"G7",
+					"D7",
+					"A7",
+					"D7"
+				],
+				"bpm": 96
+			},
+			"sha256": "d72dbc86dc80bbbc2881708d7b1df3cb6fd200058c3de170b2bd5d0e8da77030"
+		},
+		{
+			"id": "s53-blues-sevenths-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class blues-sevenths)",
+			"mix22": "corpus-study53/synth/s53-blues-sevenths-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-blues-sevenths-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 83.22222222222223,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "blues-sevenths",
+				"chart": [
+					"F7",
+					"Bb7",
+					"F7",
+					"F7",
+					"Bb7",
+					"Bb7",
+					"F7",
+					"F7",
+					"C7",
+					"Bb7",
+					"F7",
+					"C7",
+					"F7",
+					"Bb7",
+					"F7",
+					"F7",
+					"Bb7",
+					"Bb7",
+					"F7",
+					"F7",
+					"C7",
+					"Bb7",
+					"F7",
+					"C7",
+					"F7",
+					"Bb7",
+					"F7",
+					"F7",
+					"Bb7",
+					"Bb7",
+					"F7",
+					"F7",
+					"C7",
+					"Bb7",
+					"F7",
+					"C7",
+					"F7"
+				],
+				"bpm": 108
+			},
+			"sha256": "3290f0cf1a901685699f85c4e0f10594bc816f4445ccc34be82f142e9a7b9b0b"
+		},
+		{
+			"id": "s53-blues-sevenths-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class blues-sevenths)",
+			"mix22": "corpus-study53/synth/s53-blues-sevenths-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-blues-sevenths-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 75,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "blues-sevenths",
+				"chart": [
+					"Ab7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"C#7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"Eb7",
+					"C#7",
+					"Ab7",
+					"Eb7",
+					"Ab7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"C#7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"Eb7",
+					"C#7",
+					"Ab7",
+					"Eb7",
+					"Ab7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"C#7",
+					"C#7",
+					"Ab7",
+					"Ab7",
+					"Eb7",
+					"C#7",
+					"Ab7",
+					"Eb7",
+					"Ab7"
+				],
+				"bpm": 120
+			},
+			"sha256": "dbe4e8732130713c8bb67d2592cdcb8c5fd6ebf3d67133f02b83e9b7f62993f4"
+		},
+		{
+			"id": "s53-blues-sevenths-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class blues-sevenths)",
+			"mix22": "corpus-study53/synth/s53-blues-sevenths-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-blues-sevenths-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-blues-sevenths-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 68.27272727272727,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "blues-sevenths",
+				"chart": [
+					"B7",
+					"E7",
+					"B7",
+					"B7",
+					"E7",
+					"E7",
+					"B7",
+					"B7",
+					"F#7",
+					"E7",
+					"B7",
+					"F#7",
+					"B7",
+					"E7",
+					"B7",
+					"B7",
+					"E7",
+					"E7",
+					"B7",
+					"B7",
+					"F#7",
+					"E7",
+					"B7",
+					"F#7",
+					"B7",
+					"E7",
+					"B7",
+					"B7",
+					"E7",
+					"E7",
+					"B7",
+					"B7",
+					"F#7",
+					"E7",
+					"B7",
+					"F#7",
+					"B7"
+				],
+				"bpm": 132
+			},
+			"sha256": "9e41e3c4833b025495a9d956e6ecb12a8ae989c8414367638f913e4e4226d359"
+		},
+		{
+			"id": "s53-minor-major-five-Am",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class minor-major-five)",
+			"mix22": "corpus-study53/synth/s53-minor-major-five-Am/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-minor-major-five-Am/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Am/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Am/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Am/drums.32000.f32le.raw"
+			],
+			"durationSec": 106,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "minor-major-five",
+				"chart": [
+					"Am",
+					"Dm",
+					"E",
+					"Am",
+					"Am",
+					"Dm",
+					"E",
+					"Am",
+					"Am",
+					"Dm",
+					"E",
+					"Am",
+					"Am",
+					"Dm",
+					"E",
+					"Am",
+					"Am",
+					"Dm",
+					"E",
+					"Am",
+					"Am",
+					"F",
+					"Dm",
+					"E",
+					"Am",
+					"F",
+					"Dm",
+					"E",
+					"Am",
+					"F",
+					"Dm",
+					"E",
+					"Am",
+					"F",
+					"Dm",
+					"E",
+					"Am",
+					"F",
+					"Dm",
+					"E",
+					"Am",
+					"Am"
+				],
+				"bpm": 96
+			},
+			"sha256": "09022fec94efdb3ec98d689859bff31c3edd7768d77470b03734cf052662abeb"
+		},
+		{
+			"id": "s53-minor-major-five-Cm",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class minor-major-five)",
+			"mix22": "corpus-study53/synth/s53-minor-major-five-Cm/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-minor-major-five-Cm/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Cm/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Cm/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Cm/drums.32000.f32le.raw"
+			],
+			"durationSec": 94.33333333333334,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "minor-major-five",
+				"chart": [
+					"Cm",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm",
+					"Ab",
+					"Fm",
+					"G",
+					"Cm",
+					"Ab",
+					"Fm",
+					"G",
+					"Cm",
+					"Ab",
+					"Fm",
+					"G",
+					"Cm",
+					"Ab",
+					"Fm",
+					"G",
+					"Cm",
+					"Ab",
+					"Fm",
+					"G",
+					"Cm",
+					"Cm"
+				],
+				"bpm": 108
+			},
+			"sha256": "d04f54b1f6c10964714c42a427408a120eaa9f746087081e5b14c87858842317"
+		},
+		{
+			"id": "s53-minor-major-five-F#m",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class minor-major-five)",
+			"mix22": "corpus-study53/synth/s53-minor-major-five-F#m/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-minor-major-five-F#m/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-F#m/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-F#m/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-F#m/drums.32000.f32le.raw"
+			],
+			"durationSec": 85,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "minor-major-five",
+				"chart": [
+					"F#m",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m",
+					"D",
+					"Bm",
+					"C#",
+					"F#m",
+					"D",
+					"Bm",
+					"C#",
+					"F#m",
+					"D",
+					"Bm",
+					"C#",
+					"F#m",
+					"D",
+					"Bm",
+					"C#",
+					"F#m",
+					"D",
+					"Bm",
+					"C#",
+					"F#m",
+					"F#m"
+				],
+				"bpm": 120
+			},
+			"sha256": "4c961bbe4af0ef0704ba785f34a37e32c8689e2fc1e597978726684cd578036e"
+		},
+		{
+			"id": "s53-minor-major-five-Bbm",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class minor-major-five)",
+			"mix22": "corpus-study53/synth/s53-minor-major-five-Bbm/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-minor-major-five-Bbm/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Bbm/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Bbm/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-minor-major-five-Bbm/drums.32000.f32le.raw"
+			],
+			"durationSec": 77.36363636363636,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "minor-major-five",
+				"chart": [
+					"Bbm",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm",
+					"F#",
+					"Ebm",
+					"F",
+					"Bbm",
+					"F#",
+					"Ebm",
+					"F",
+					"Bbm",
+					"F#",
+					"Ebm",
+					"F",
+					"Bbm",
+					"F#",
+					"Ebm",
+					"F",
+					"Bbm",
+					"F#",
+					"Ebm",
+					"F",
+					"Bbm",
+					"Bbm"
+				],
+				"bpm": 132
+			},
+			"sha256": "29e20722fc7a3adf7ca96a53b71228b59aac81edd6682855652d6d4c3de56e52"
+		},
+		{
+			"id": "s53-borrowed-chords-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class borrowed-chords)",
+			"mix22": "corpus-study53/synth/s53-borrowed-chords-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-borrowed-chords-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 106,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "borrowed-chords",
+				"chart": [
+					"D",
+					"C",
+					"G",
+					"D",
+					"D",
+					"C",
+					"G",
+					"D",
+					"D",
+					"C",
+					"G",
+					"D",
+					"D",
+					"C",
+					"G",
+					"D",
+					"D",
+					"C",
+					"G",
+					"D",
+					"D",
+					"G",
+					"Gm",
+					"D",
+					"D",
+					"G",
+					"Gm",
+					"D",
+					"D",
+					"G",
+					"Gm",
+					"D",
+					"D",
+					"G",
+					"Gm",
+					"D",
+					"D",
+					"G",
+					"Gm",
+					"D",
+					"D",
+					"D"
+				],
+				"bpm": 96
+			},
+			"sha256": "f04f58e24dfaae70771135c28cadcb2d5fa5e662eebdf5d2345a380a35087a51"
+		},
+		{
+			"id": "s53-borrowed-chords-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class borrowed-chords)",
+			"mix22": "corpus-study53/synth/s53-borrowed-chords-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-borrowed-chords-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 94.33333333333334,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "borrowed-chords",
+				"chart": [
+					"F",
+					"Eb",
+					"Bb",
+					"F",
+					"F",
+					"Eb",
+					"Bb",
+					"F",
+					"F",
+					"Eb",
+					"Bb",
+					"F",
+					"F",
+					"Eb",
+					"Bb",
+					"F",
+					"F",
+					"Eb",
+					"Bb",
+					"F",
+					"F",
+					"Bb",
+					"Bbm",
+					"F",
+					"F",
+					"Bb",
+					"Bbm",
+					"F",
+					"F",
+					"Bb",
+					"Bbm",
+					"F",
+					"F",
+					"Bb",
+					"Bbm",
+					"F",
+					"F",
+					"Bb",
+					"Bbm",
+					"F",
+					"F",
+					"F"
+				],
+				"bpm": 108
+			},
+			"sha256": "e94fb0ab8662b9007fad2870ce05f193b3580be4b7ec7cfb267bd3da07e52bda"
+		},
+		{
+			"id": "s53-borrowed-chords-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class borrowed-chords)",
+			"mix22": "corpus-study53/synth/s53-borrowed-chords-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-borrowed-chords-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 85,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "borrowed-chords",
+				"chart": [
+					"Ab",
+					"F#",
+					"C#",
+					"Ab",
+					"Ab",
+					"F#",
+					"C#",
+					"Ab",
+					"Ab",
+					"F#",
+					"C#",
+					"Ab",
+					"Ab",
+					"F#",
+					"C#",
+					"Ab",
+					"Ab",
+					"F#",
+					"C#",
+					"Ab",
+					"Ab",
+					"C#",
+					"C#m",
+					"Ab",
+					"Ab",
+					"C#",
+					"C#m",
+					"Ab",
+					"Ab",
+					"C#",
+					"C#m",
+					"Ab",
+					"Ab",
+					"C#",
+					"C#m",
+					"Ab",
+					"Ab",
+					"C#",
+					"C#m",
+					"Ab",
+					"Ab",
+					"Ab"
+				],
+				"bpm": 120
+			},
+			"sha256": "9d4fbc316bd781e796deb8cea5b0bf7c744440dc2eefec56b39f4519b0c43622"
+		},
+		{
+			"id": "s53-borrowed-chords-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class borrowed-chords)",
+			"mix22": "corpus-study53/synth/s53-borrowed-chords-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-borrowed-chords-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-borrowed-chords-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 77.36363636363636,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "borrowed-chords",
+				"chart": [
+					"B",
+					"A",
+					"E",
+					"B",
+					"B",
+					"A",
+					"E",
+					"B",
+					"B",
+					"A",
+					"E",
+					"B",
+					"B",
+					"A",
+					"E",
+					"B",
+					"B",
+					"A",
+					"E",
+					"B",
+					"B",
+					"E",
+					"Em",
+					"B",
+					"B",
+					"E",
+					"Em",
+					"B",
+					"B",
+					"E",
+					"Em",
+					"B",
+					"B",
+					"E",
+					"Em",
+					"B",
+					"B",
+					"E",
+					"Em",
+					"B",
+					"B",
+					"B"
+				],
+				"bpm": 132
+			},
+			"sha256": "da253e267a6b3f66e034838a2cbc0f4f8611546d4cc0d6bbf926bc889e5e30cf"
+		},
+		{
+			"id": "s53-modulation-up-tone-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class modulation-up-tone)",
+			"mix22": "corpus-study53/synth/s53-modulation-up-tone-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-modulation-up-tone-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 121,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 60,
+						"value": "E major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 60,
+						"value": "E major"
+					}
+				]
+			},
+			"synth": {
+				"cls": "modulation-up-tone",
+				"chart": [
+					"D",
+					"G",
+					"A",
+					"Bm",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"G",
+					"A",
+					"Bm",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"D",
+					"G",
+					"A",
+					"Bm",
+					"D",
+					"Bm",
+					"G",
+					"A",
+					"E",
+					"A",
+					"B",
+					"C#m",
+					"E",
+					"C#m",
+					"A",
+					"B",
+					"E",
+					"A",
+					"B",
+					"C#m",
+					"E",
+					"C#m",
+					"A",
+					"B",
+					"E",
+					"A",
+					"B",
+					"C#m",
+					"E",
+					"C#m",
+					"A",
+					"B"
+				],
+				"bpm": 96
+			},
+			"sha256": "2f238083b6bf4be6e1d8283a83f87b57a85d78768edda4585a07adb8da7837c4"
+		},
+		{
+			"id": "s53-modulation-up-tone-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class modulation-up-tone)",
+			"mix22": "corpus-study53/synth/s53-modulation-up-tone-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-modulation-up-tone-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 107.66666666666667,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					},
+					{
+						"start": 53.333333333333336,
+						"value": "G major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 53.333333333333336,
+						"value": "G major"
+					}
+				]
+			},
+			"synth": {
+				"cls": "modulation-up-tone",
+				"chart": [
+					"F",
+					"Bb",
+					"C",
+					"Dm",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Bb",
+					"C",
+					"Dm",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"F",
+					"Bb",
+					"C",
+					"Dm",
+					"F",
+					"Dm",
+					"Bb",
+					"C",
+					"G",
+					"C",
+					"D",
+					"Em",
+					"G",
+					"Em",
+					"C",
+					"D",
+					"G",
+					"C",
+					"D",
+					"Em",
+					"G",
+					"Em",
+					"C",
+					"D",
+					"G",
+					"C",
+					"D",
+					"Em",
+					"G",
+					"Em",
+					"C",
+					"D"
+				],
+				"bpm": 108
+			},
+			"sha256": "ba0a3a01e6db07379aed94dae0d67e6e6f71fc9bc7ae74631a273c6d97fe9ba3"
+		},
+		{
+			"id": "s53-modulation-up-tone-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class modulation-up-tone)",
+			"mix22": "corpus-study53/synth/s53-modulation-up-tone-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-modulation-up-tone-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 97,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					},
+					{
+						"start": 48,
+						"value": "B♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 48,
+						"value": "B♭ major"
+					}
+				]
+			},
+			"synth": {
+				"cls": "modulation-up-tone",
+				"chart": [
+					"Ab",
+					"C#",
+					"Eb",
+					"Fm",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"C#",
+					"Eb",
+					"Fm",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Ab",
+					"C#",
+					"Eb",
+					"Fm",
+					"Ab",
+					"Fm",
+					"C#",
+					"Eb",
+					"Bb",
+					"Eb",
+					"F",
+					"Gm",
+					"Bb",
+					"Gm",
+					"Eb",
+					"F",
+					"Bb",
+					"Eb",
+					"F",
+					"Gm",
+					"Bb",
+					"Gm",
+					"Eb",
+					"F",
+					"Bb",
+					"Eb",
+					"F",
+					"Gm",
+					"Bb",
+					"Gm",
+					"Eb",
+					"F"
+				],
+				"bpm": 120
+			},
+			"sha256": "0d5771e66019bcbdbfb80b5d450fc3624c967c50f51511969b8af1225c4b599e"
+		},
+		{
+			"id": "s53-modulation-up-tone-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class modulation-up-tone)",
+			"mix22": "corpus-study53/synth/s53-modulation-up-tone-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-modulation-up-tone-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-modulation-up-tone-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 88.27272727272727,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					},
+					{
+						"start": 43.63636363636363,
+						"value": "C♯ major"
+					}
+				],
+				"opening": true,
+				"changes": "graded",
+				"gradedChanges": [
+					{
+						"start": 43.63636363636363,
+						"value": "C♯ major"
+					}
+				]
+			},
+			"synth": {
+				"cls": "modulation-up-tone",
+				"chart": [
+					"B",
+					"E",
+					"F#",
+					"Abm",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"E",
+					"F#",
+					"Abm",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"B",
+					"E",
+					"F#",
+					"Abm",
+					"B",
+					"Abm",
+					"E",
+					"F#",
+					"C#",
+					"F#",
+					"Ab",
+					"Bbm",
+					"C#",
+					"Bbm",
+					"F#",
+					"Ab",
+					"C#",
+					"F#",
+					"Ab",
+					"Bbm",
+					"C#",
+					"Bbm",
+					"F#",
+					"Ab",
+					"C#",
+					"F#",
+					"Ab",
+					"Bbm",
+					"C#",
+					"Bbm",
+					"F#",
+					"Ab"
+				],
+				"bpm": 132
+			},
+			"sha256": "0baee089c802b0edeb05416ff9f6ce6d0d3761deedaff41e8f7d5e4c8d7a9262"
+		},
+		{
+			"id": "s53-rest-on-five-D",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class rest-on-five)",
+			"mix22": "corpus-study53/synth/s53-rest-on-five-D/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-rest-on-five-D/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-D/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-D/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-D/drums.32000.f32le.raw"
+			],
+			"durationSec": 111,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "rest-on-five",
+				"chart": [
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D",
+					"A",
+					"A7",
+					"Asus4",
+					"A",
+					"A",
+					"A7",
+					"Asus4",
+					"A",
+					"A",
+					"A7",
+					"Asus4",
+					"A",
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D",
+					"D",
+					"G",
+					"A",
+					"D"
+				],
+				"bpm": 96
+			},
+			"sha256": "dee8e911509d02eb73655a7555cba3bb843ae1138460420596f711837bb1b824"
+		},
+		{
+			"id": "s53-rest-on-five-F",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class rest-on-five)",
+			"mix22": "corpus-study53/synth/s53-rest-on-five-F/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-rest-on-five-F/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-F/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-F/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-F/drums.32000.f32le.raw"
+			],
+			"durationSec": 98.77777777777779,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "rest-on-five",
+				"chart": [
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"C",
+					"C7",
+					"Csus4",
+					"C",
+					"C",
+					"C7",
+					"Csus4",
+					"C",
+					"C",
+					"C7",
+					"Csus4",
+					"C",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F",
+					"F",
+					"Bb",
+					"C",
+					"F"
+				],
+				"bpm": 108
+			},
+			"sha256": "b31272d1ed2ba6d1dadf66676075b29e93e3b7d46c78a8003db711b9924ab6fa"
+		},
+		{
+			"id": "s53-rest-on-five-Ab",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class rest-on-five)",
+			"mix22": "corpus-study53/synth/s53-rest-on-five-Ab/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-rest-on-five-Ab/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-Ab/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-Ab/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-Ab/drums.32000.f32le.raw"
+			],
+			"durationSec": 89,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "rest-on-five",
+				"chart": [
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Eb",
+					"Eb7",
+					"Ebsus4",
+					"Eb",
+					"Eb",
+					"Eb7",
+					"Ebsus4",
+					"Eb",
+					"Eb",
+					"Eb7",
+					"Ebsus4",
+					"Eb",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab",
+					"Ab",
+					"C#",
+					"Eb",
+					"Ab"
+				],
+				"bpm": 120
+			},
+			"sha256": "ab15745da48e645a888fd981e809f4bc598e4233e84a3d5b431841cfdc14395b"
+		},
+		{
+			"id": "s53-rest-on-five-B",
+			"group": "synthetic",
+			"truthKind": "synthetic",
+			"truthSource": "by construction (src/study53/synth53.ts, class rest-on-five)",
+			"mix22": "corpus-study53/synth/s53-rest-on-five-B/mix.22050.f32le.raw",
+			"stems32": [
+				"corpus-study53/synth/s53-rest-on-five-B/bass.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-B/comp.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-B/voice.32000.f32le.raw",
+				"corpus-study53/synth/s53-rest-on-five-B/drums.32000.f32le.raw"
+			],
+			"durationSec": 81,
+			"truth": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"opening": true,
+				"changes": "single",
+				"gradedChanges": []
+			},
+			"synth": {
+				"cls": "rest-on-five",
+				"chart": [
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"F#",
+					"F#7",
+					"F#sus4",
+					"F#",
+					"F#",
+					"F#7",
+					"F#sus4",
+					"F#",
+					"F#",
+					"F#7",
+					"F#sus4",
+					"F#",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B",
+					"B",
+					"E",
+					"F#",
+					"B"
+				],
+				"bpm": 132
+			},
+			"sha256": "2d7ced20884868bae8c97e09166c8f798632b4a453b5b25a0d4af5c841ce96ac"
+		}
+	]
+}

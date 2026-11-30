@@ -59,7 +59,11 @@
 		"audit": "fallow audit",
 		"dead-code": "fallow dead-code",
 		"dupes": "fallow dupes",
-		"health": "fallow health"
+		"health": "fallow health",
+		"study53:fixture": "bun scripts/build-fixture53.ts",
+		"study53:run": "bun scripts/run-study53.ts",
+		"study53:pilot": "bun scripts/run-study53-llm.ts --pilot",
+		"study53:analyze": "bun scripts/analyze-study53.ts"
 	},
 	"dependencies": {
 		"@ai-sdk/gateway": "^4.0.82",
@@ -79,6 +83,7 @@
 		"@types/svg-to-pdfkit": "^0.1.4",
 		"barmark": "0.5.0",
 		"barmark-0-17": "npm:barmark@0.17.0",
+		"barmark-0-26": "npm:barmark@0.26.0",
 		"fallow": "3.43.1",
 		"onnxruntime-web": "1.31.1",
 		"typescript": "^6.0.3"
