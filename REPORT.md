@@ -1,5 +1,196 @@
 # stem-bench REPORT
 
+## Study 53 — the key from the chords: the rule beats the stems' detector (96 % against 84 % of songs' opening keys, and on every voice-on-the-fifth case), its 0.1 margin holds, and the model asked where it is unsure does no better than the rule (2026-11-30)
+
+Registered at 5abeead (docs/BRIEF-STUDY53.md), before any arm ran.
+Ports of stem-shovel dab2b7eb pinned by hash: `keyFromChords`, the
+prompt, message and parser, and the detector of v0.274.0. 129 items:
+97 with typed keys (49 in the **songs set**: 7 Badverbs, 10 Josh
+Woodward, 2 JAAH, 30 GuitarSet excerpts; and 48 Winterreise
+recordings) and 32 synthesized (eight failure classes in four keys).
+The chord model's runs on every mix are the fixture
+(results/study53-chords/). The deterministic arms ran twice and gave
+identical files (S53-G0 holds). The pilot was `google/gemini-3-flash`,
+one call per item: **$1.65 of the $3 fence** by the gateway's own
+reported cost, 129 calls, every answer parsed, median latency 19 s
+(about 4,100 output tokens a call, almost all reasoning).
+The matrix is not run (results/analysis-study53.txt has every table).
+
+### Opening key (exact; MIREX weighted)
+
+| set | detector (stems) | rule | model (pilot) | hybrid (rule if margin ≥ 0.1, else model) |
+|---|---|---|---|---|
+| songs, 49 | 41 (83.7 %; 0.863) | **47 (95.9 %; 0.963)** | 46 (93.9 %; 0.951) | 46 (93.9 %; 0.955) |
+| Winterreise, 48 | 28 (58.3 %; 0.706) | **44 (91.7 %; 0.929)** | 43 (89.6 %; 0.915) | 44 (91.7 %; 0.931) |
+| synthetic, 32 | 28 (87.5 %) | 30 (93.8 %) | **32 (100 %)** | **32 (100 %)** |
+| all typed, 97 | 69 (71.1 %; 0.786) | **91 (93.8 %; 0.946)** | 89 (91.8 %; 0.933) | 90 (92.8 %; 0.943) |
+
+Error classes on the typed items: the detector's 28 are fifth 12,
+other 10, parallel 3, relative 2, fourth 1 (on Winterreise ten of its
+twenty are the fifth's key; on the songs set its eight spread: other 4,
+fifth 2, fourth 1, relative 1). The rule's six are parallel 4 and
+other 2; the model's eight relative 3, parallel 3, other 2. By group,
+detector / rule / model: Badverbs 7 / 7 / 7 of 7; Josh Woodward 10 / 8 /
+9 of 10; JAAH 2 / 2 / 2; GuitarSet 22 / 30 / 28 of 30.
+
+**The reporter's failure, reproduced and cured.** On `fifth-voice` (a
+voice holding the fifth over I V IV and iii ii, four keys) the
+detector names the fifth's key 4 of 4 times; the rule, the model and
+the hybrid are right 4 of 4, the rule with margins 0.148 to 0.164, so
+production would take it at its word without a call. Every other
+synthetic class but one is 4 of 4 for every arm, the detector
+included: the classes built against the rule (`relative-tie`,
+`one-four-vamp`, `borrowed-chords`) all came out right, with margins
+0.011 to 0.047, so production would ask the model on each and the
+model was right on each.
+
+### The 0.1 margin
+
+On the songs set 33 of 49 items (67 %) have a margin of 0.1 or more,
+and the rule is right on 32 of them (97.0 %); under 0.1 it is right on
+15 of 16. All typed items: 62 of 65 (95.4 %) sure and right, 29 of 32
+right below. By band, all typed: under 0.05, 7 of 9; 0.05 to 0.1, 22 of
+23; 0.1 to 0.2, 27 of 28; 0.2 and over, 35 of 37. The rule's accuracy
+hardly moves with its margin above 0.05; what the margin finds is the
+few items under 0.05. *Observation, not a gate:* at 0.05 the songs set
+would be 90 % sure and 97.7 % right; the registered 0.1 stands.
+
+The one songs-set item the rule gets wrong while sure (margin 0.335)
+is a song whose first ten-second window reads D major and the rest D
+minor: the rule reports D major at 0 and D minor from 10 s, so its
+opening key is an intro's. See the defects below.
+
+### Where the rule is unsure: the model
+
+48 items have a margin under 0.1 (16 songs, 16 Winterreise, 16
+synthetic). On them the rule is right 43 times and the model 44: on the
+songs set the rule 15 and the model 14 (the one discordant item is the
+rule's), on Winterreise 14 and 14, on the synthetic 14 and 16 (the two
+modulation items whose opening is a relative tie). McNemar p = 1.0
+pooled on the typed items. The model's three misses on the songs set:
+two GuitarSet minor-key excerpts named B major (A♭ minor's relative,
+and E♭ minor), and an A minor song named C major, which the rule also
+misses (as F major).
+
+**Cost per song** (the pilot's gateway-reported cost): the model on
+every song $0.0104 on the songs set, $0.0191 on Winterreise's longer
+lists; the hybrid $0.0035 and $0.0072. The hybrid's accuracy is the
+rule's within one item everywhere.
+
+### Key changes
+
+| | detector | rule | model | hybrid |
+|---|---|---|---|---|
+| false changes per single-key song, songs set (47) | 0.319 (10 songs) | 0.064 (3) | 0.000 | 0.021 (1) |
+| false changes per single-key song, synthetic (28) | 0.286 (all 4 `rest-on-five`, two each) | 0 | 0 | 0 |
+| Mop Heart's A to B at 99.6 s | found | found | found | found |
+| synthetic modulations up a tone, found to the right key | 3 of 4 | 1 of 4 | 4 of 4 | 4 of 4 |
+| Winterreise: annotator 1's lasting changes found (97) | 26, of 96 reported | 15, of 31 reported | 2, of 8 reported | 9, of 17 reported |
+
+The detector invents a change on a fifth of the single-key songs and
+reads every twelve-bar rest on V as a modulation; the rule invents
+almost none. On the synthetic modulations the rule places every change
+within 10 s but names the right new key once: those items' progression
+(I IV V vi I vi IV V) gives a key and its relative equal chord time, so
+the rule's tie falls to the relative on three keys (D to C♯ minor,
+which is E's relative; F as D minor to E minor; A♭ as F minor to G
+minor). This is a property of the fixture the analyst did not intend
+and of the rule's tie-break, below; the gate is scored as registered.
+On Winterreise's frequent art-song modulations every arm finds few;
+the detector finds the most by reporting three times as many changes.
+
+### Decision rules
+
+- **S53-G0 PASS.** Pins and tests pass (525 tests), every item has its
+  runs, the deterministic arms reproduce byte for byte.
+- **S53-D1 PASS.** Songs set: rule 95.9 % against the detector's
+  83.7 % (+12.2 points, needed 5), weighted 0.963 against 0.863,
+  `fifth-voice` 4 of 4. **Where a song has chord runs, the chords' key
+  should replace the detector's.**
+- **S53-D2 PASS.** 97.0 % right at margin ≥ 0.1 (needed 90 %), 67 % of
+  songs covered (needed 40 %). **0.1 stands.**
+- **S53-D3 FAIL (pilot).** On the 48 unsure items the model is right on
+  44 and the rule on 43 (the model needed more: it has one more, so
+  that half passes), but on the songs set the hybrid is right on 46
+  against the rule's 47 (needed at least the rule's). The model call
+  where the rule is unsure did not earn its place in this pilot.
+- **S53-D4 FAIL.** The model on every song: 93.9 %, the same as the
+  hybrid (needed +5 points).
+- **S53-D5 FAIL.** False changes: rule 0.111 per single-key song (all
+  81 typed and synthetic) against the detector's 0.370, under 0.2; but
+  the rule found 1 of the 4 synthetic modulations (needed 3), for the
+  tie reason above.
+
+### Predictions
+
+Right: P1 (+12.2 points), P4 (97.0 %), P5 (32.7 % unsure), P7 (0.111
+against 0.370), P8 (rule 4 of 4, detector 0 of 4), P11 (0 unparsed of
+129). Wrong: P2 (the detector's commonest songs-set error is "other",
+not the fifth; on Winterreise it is the fifth), P3 (the rule's is the
+parallel, not the relative), P6 (the model was one item better, not
+three), P9 (the rule got every borrowed-chord item right), P10 (1 of
+4 modulations), P12 (the rule and the model are near 90 % on
+Winterreise). Six of twelve.
+
+### Post hoc, labelled: production's shipped fallback
+
+After registration the app's session reported that production's final
+logic (stem-shovel src/lib/server/chordsKey.ts at 498ffeb4) differs in
+one branch from the registered hybrid: when the model fails or does
+not parse, the song keeps the detector's key, not the rule's. In the
+pilot no call failed and no answer went unparsed, so the two hybrids
+are identical on every item (songs 46 of 49, Winterreise 44 of 48,
+synthetic 32 of 32). The branch matters only when the gateway fails,
+and then, on this study's numbers, the rule's key (95.9 %) is the
+better fallback than the detector's (83.7 %) — an inference from the
+two arms' accuracy, not a measured branch.
+
+### Defects and surprises in the production code (from the ports; nothing fixed)
+
+1. **A tie goes to the lowest-numbered key.** `bestPath` keeps the
+   first maximum in the order C major, C minor, C♯ major … B minor, so
+   where a key and its relative hold equal chord time the answer
+   depends on the key's letter. Seen on three synthetic modulations.
+   Production asks the model there (margin near 0), which got all four
+   right, so the defect is contained by the hybrid, not by the rule.
+2. **A ten-second intro can be the opening key.** With a change cost of
+   1, a first window that reads a different key (an intro on the
+   parallel major) is kept as its own key, and the rule reports it at 0
+   with a high margin (0.335 on the one songs-set case). An app that
+   sets the song's key from `keys[0]` takes the intro's.
+3. **`combineKeySegments` depends on stem order and skips the tonal
+   weighting.** It sums stems by the first stem's windows (a longer
+   later stem loses its tail) and without the tonal weighting
+   `combineFeatures` applies, so a drum stem's chroma votes like a
+   pitched one. The bench passed stems longest first; the upload path
+   passes them in upload order.
+
+### What it does not show
+
+Forty-nine songs-set items (±14 points on a share), thirty of them
+short guitar excerpts; one typed pop modulation; no phone, live or
+solo-voice recordings. The synthetic set is heard cleanly by the chord
+model (90 % to 99 % of chart time on the right root), so it tests the
+rule's logic more than the chord model's ear. One pilot pass at
+temperature 0: the model's numbers are one sample.
+
+### What stem-shovel should do
+
+- Set a new song's opening key from the chords' rule wherever the chord
+  model has run; keep the detector only where it has not (D1, D2).
+- Do not count on the model call to lift accuracy: in the pilot it
+  matched the rule, never beat it on the songs, and costs a
+  twenty-second call. If it stays (for the ties of defect 1, where it
+  was right every time), the fallback on a failed call should be the
+  rule's key rather than the detector's.
+- Consider the tie and intro cases (defects 1 and 2) before trusting
+  the rule's change list as the song's key changes.
+
+**Awaiting Kevin:** the matrix (two more gemini-3-flash passes and one
+claude-fable-5-1 pass, fence $15, about $11 estimated), only if he
+wants D3 and D4 confirmed or overturned; the pilot gives little reason
+to expect the model to pull ahead.
+
 ## Correction (2026-11-07, prompted by Kevin): the recordings are metronome-exact at their declared tempos — the broken legs were the bench's DTW ruler and one chart's arrangement, and Studies 23b/24's tempo interpretations are withdrawn
 
 Kevin's correction ("their tempo is precisely metronomically constant"

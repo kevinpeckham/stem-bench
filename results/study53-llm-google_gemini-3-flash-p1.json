@@ -1,0 +1,3026 @@
+{
+	"model": "google/gemini-3-flash",
+	"pass": 1,
+	"mode": "pilot",
+	"records": [
+		{
+			"id": "mmkk-peaceful-dreams",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1751,
+				"outputTokens": 1254,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0046375,
+			"cost": 0.0046375,
+			"latencyMs": 6007
+		},
+		{
+			"id": "mmkk-the-bells",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1000,
+				"outputTokens": 3343,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.010529,
+			"cost": 0.010529,
+			"latencyMs": 21008
+		},
+		{
+			"id": "jw-same-boat",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1873,
+				"outputTokens": 1590,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0057065,
+			"cost": 0.0057065,
+			"latencyMs": 9149
+		},
+		{
+			"id": "jw-cherubs",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1403,
+				"outputTokens": 4529,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0142885,
+			"cost": 0.0142885,
+			"latencyMs": 26181
+		},
+		{
+			"id": "jw-california-lullabye",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 984,
+				"outputTokens": 1497,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.004983,
+			"cost": 0.004983,
+			"latencyMs": 6197
+		},
+		{
+			"id": "jw-gravity",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1564,
+				"outputTokens": 1402,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.004988,
+			"cost": 0.004988,
+			"latencyMs": 8306
+		},
+		{
+			"id": "jw-im-letting-go",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1167,
+				"outputTokens": 4534,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0141855,
+			"cost": 0.0141855,
+			"latencyMs": 28089
+		},
+		{
+			"id": "jw-swansong",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1449,
+				"outputTokens": 1922,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0064905,
+			"cost": 0.0064905,
+			"latencyMs": 7244
+		},
+		{
+			"id": "jw-goodbye-to-spring",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1301,
+				"outputTokens": 7697,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0237415,
+			"cost": 0.0237415,
+			"latencyMs": 29765
+		},
+		{
+			"id": "gs-BN2-166-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 542,
+				"outputTokens": 1028,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003355,
+			"cost": 0.003355,
+			"latencyMs": 6264
+		},
+		{
+			"id": "gs-Jazz3-137-Eb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"Eb major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 474,
+				"outputTokens": 7700,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023337,
+			"cost": 0.023337,
+			"latencyMs": 49490
+		},
+		{
+			"id": "gs-Jazz3-150-C",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 580,
+				"outputTokens": 975,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003215,
+			"cost": 0.003215,
+			"latencyMs": 6134
+		},
+		{
+			"id": "gs-Rock3-117-Bb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"Bb major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 492,
+				"outputTokens": 7698,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.02334,
+			"cost": 0.02334,
+			"latencyMs": 31023
+		},
+		{
+			"id": "gs-Rock3-148-C",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 440,
+				"outputTokens": 768,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.002524,
+			"cost": 0.002524,
+			"latencyMs": 4895
+		},
+		{
+			"id": "gs-SS3-84-Bb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"Bb major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 520,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023357,
+			"cost": 0.023357,
+			"latencyMs": 29574
+		},
+		{
+			"id": "gs-SS3-98-C",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 503,
+				"outputTokens": 1346,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0042895,
+			"cost": 0.0042895,
+			"latencyMs": 5295
+		},
+		{
+			"id": "swd-03_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"F# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2067,
+				"outputTokens": 7703,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0241425,
+			"cost": 0.0241425,
+			"latencyMs": 48370
+		},
+		{
+			"id": "swd-05_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"E major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1758,
+				"outputTokens": 6436,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.020187,
+			"cost": 0.020187,
+			"latencyMs": 26849
+		},
+		{
+			"id": "swd-05_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1705,
+				"outputTokens": 7701,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0239555,
+			"cost": 0.0239555,
+			"latencyMs": 31087
+		},
+		{
+			"id": "swd-07_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1784,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.02398,
+			"cost": 0.02398,
+			"latencyMs": 45502
+		},
+		{
+			"id": "swd-07_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"C# minor\"}, {\"start\": 56.1, \"key\": \"D major\"}, {\"start\": 95.2, \"key\": \"D minor\"}, {\"start\": 117.2, \"key\": \"C# minor\"}, {\"start\": 134.6, \"key\": \"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 56.1,
+					"value": "D major"
+				},
+				{
+					"start": 95.2,
+					"value": "D minor"
+				},
+				{
+					"start": 117.2,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 134.6,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2009,
+				"outputTokens": 7768,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0243085,
+			"cost": 0.0243085,
+			"latencyMs": 29601
+		},
+		{
+			"id": "swd-10_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1432,
+				"outputTokens": 1705,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.005831,
+			"cost": 0.005831,
+			"latencyMs": 9908
+		},
+		{
+			"id": "swd-10_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1729,
+				"outputTokens": 7697,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0239555,
+			"cost": 0.0239555,
+			"latencyMs": 39757
+		},
+		{
+			"id": "swd-11_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1919,
+				"outputTokens": 7698,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0240535,
+			"cost": 0.0240535,
+			"latencyMs": 39606
+		},
+		{
+			"id": "swd-18_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 644,
+				"outputTokens": 1452,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.004678,
+			"cost": 0.004678,
+			"latencyMs": 8305
+		},
+		{
+			"id": "swd-20_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2193,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0241845,
+			"cost": 0.0241845,
+			"latencyMs": 30153
+		},
+		{
+			"id": "swd-20_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2177,
+				"outputTokens": 7694,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0241705,
+			"cost": 0.0241705,
+			"latencyMs": 47867
+		},
+		{
+			"id": "swd-21_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1864,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.02402,
+			"cost": 0.02402,
+			"latencyMs": 44143
+		},
+		{
+			"id": "swd-21_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"Eb major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1948,
+				"outputTokens": 7700,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.024074,
+			"cost": 0.024074,
+			"latencyMs": 30353
+		},
+		{
+			"id": "swd-23_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"G major\"}, {\"start\": 90.3, \"key\": \"G minor\"}, {\"start\": 141.3, \"key\": \"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 90.3,
+					"value": "G minor"
+				},
+				{
+					"start": 141.3,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1327,
+				"outputTokens": 7732,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0238595,
+			"cost": 0.0238595,
+			"latencyMs": 30629
+		},
+		{
+			"id": "swd-23_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"},{\"start\":84.1,\"key\":\"G minor\"},{\"start\":136.1,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 84.1,
+					"value": "G minor"
+				},
+				{
+					"start": 136.1,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1419,
+				"outputTokens": 7722,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0238755,
+			"cost": 0.0238755,
+			"latencyMs": 44593
+		},
+		{
+			"id": "swd-24_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"G minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1590,
+				"outputTokens": 7702,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023901,
+			"cost": 0.023901,
+			"latencyMs": 40884
+		},
+		{
+			"id": "s53-relative-tie-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 710,
+				"outputTokens": 1045,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.00349,
+			"cost": 0.00349,
+			"latencyMs": 6429
+		},
+		{
+			"id": "s53-relative-tie-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 706,
+				"outputTokens": 1043,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003482,
+			"cost": 0.003482,
+			"latencyMs": 5589
+		},
+		{
+			"id": "s53-relative-tie-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 717,
+				"outputTokens": 516,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0019065,
+			"cost": 0.0019065,
+			"latencyMs": 2907
+		},
+		{
+			"id": "s53-relative-tie-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 728,
+				"outputTokens": 363,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001453,
+			"cost": 0.001453,
+			"latencyMs": 3088
+		},
+		{
+			"id": "s53-one-four-vamp-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 690,
+				"outputTokens": 1018,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003399,
+			"cost": 0.003399,
+			"latencyMs": 4590
+		},
+		{
+			"id": "s53-one-four-vamp-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 706,
+				"outputTokens": 524,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001925,
+			"cost": 0.001925,
+			"latencyMs": 4314
+		},
+		{
+			"id": "s53-one-four-vamp-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 727,
+				"outputTokens": 4240,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0130835,
+			"cost": 0.0130835,
+			"latencyMs": 18456
+		},
+		{
+			"id": "s53-one-four-vamp-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 698,
+				"outputTokens": 810,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.002779,
+			"cost": 0.002779,
+			"latencyMs": 4651
+		},
+		{
+			"id": "s53-borrowed-chords-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 619,
+				"outputTokens": 509,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0018365,
+			"cost": 0.0018365,
+			"latencyMs": 3360
+		},
+		{
+			"id": "s53-borrowed-chords-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 613,
+				"outputTokens": 983,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0032555,
+			"cost": 0.0032555,
+			"latencyMs": 5806
+		},
+		{
+			"id": "s53-borrowed-chords-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 668,
+				"outputTokens": 764,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.002626,
+			"cost": 0.002626,
+			"latencyMs": 6129
+		},
+		{
+			"id": "s53-borrowed-chords-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 586,
+				"outputTokens": 3551,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.010946,
+			"cost": 0.010946,
+			"latencyMs": 16142
+		},
+		{
+			"id": "s53-modulation-up-tone-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"D major\"},{\"start\":60.2,\"key\":\"E major\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 60.2,
+					"value": "E major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 794,
+				"outputTokens": 1701,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0055,
+			"cost": 0.0055,
+			"latencyMs": 10654
+		},
+		{
+			"id": "s53-modulation-up-tone-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"},{\"start\":53.4,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 53.4,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 772,
+				"outputTokens": 463,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001775,
+			"cost": 0.001775,
+			"latencyMs": 4011
+		},
+		{
+			"id": "s53-modulation-up-tone-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"Ab major\"}, {\"start\": 48.0, \"key\": \"Bb major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 48,
+					"value": "B♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 799,
+				"outputTokens": 7718,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0235535,
+			"cost": 0.0235535,
+			"latencyMs": 45001
+		},
+		{
+			"id": "s53-modulation-up-tone-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"},{\"start\":43.7,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				},
+				{
+					"start": 43.7,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 869,
+				"outputTokens": 1031,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0035275,
+			"cost": 0.0035275,
+			"latencyMs": 8184
+		},
+		{
+			"id": "mmkk-eat-all-the-clocks",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"E minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1165,
+				"outputTokens": 1050,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0037325,
+			"cost": 0.0037325,
+			"latencyMs": 7308
+		},
+		{
+			"id": "mmkk-i-liked-you-wild",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 426,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.02331,
+			"cost": 0.02331,
+			"latencyMs": 48136
+		},
+		{
+			"id": "mmkk-interbellum",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 843,
+				"outputTokens": 4014,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0124635,
+			"cost": 0.0124635,
+			"latencyMs": 23611
+		},
+		{
+			"id": "mmkk-letter-lands",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1041,
+				"outputTokens": 2141,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0069435,
+			"cost": 0.0069435,
+			"latencyMs": 13773
+		},
+		{
+			"id": "mmkk-mop-heart",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"},{\"start\":100.0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				},
+				{
+					"start": 100,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1122,
+				"outputTokens": 7709,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023688,
+			"cost": 0.023688,
+			"latencyMs": 47139
+		},
+		{
+			"id": "jw-let-it-in",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1717,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0239465,
+			"cost": 0.0239465,
+			"latencyMs": 30866
+		},
+		{
+			"id": "jw-afterglow",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 867,
+				"outputTokens": 899,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0031305,
+			"cost": 0.0031305,
+			"latencyMs": 4446
+		},
+		{
+			"id": "jw-my-favorite-regret",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1148,
+				"outputTokens": 988,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003538,
+			"cost": 0.003538,
+			"latencyMs": 6058
+		},
+		{
+			"id": "jaah-dippermouth-blues",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 653,
+				"outputTokens": 568,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0020305,
+			"cost": 0.0020305,
+			"latencyMs": 4801
+		},
+		{
+			"id": "jaah-livery-stable-blues",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1030,
+				"outputTokens": 6034,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.018617,
+			"cost": 0.018617,
+			"latencyMs": 39495
+		},
+		{
+			"id": "gs-BN1-129-Eb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"D# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 449,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0233215,
+			"cost": 0.0233215,
+			"latencyMs": 32732
+		},
+		{
+			"id": "gs-BN1-147-Gb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 495,
+				"outputTokens": 964,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0031395,
+			"cost": 0.0031395,
+			"latencyMs": 4243
+		},
+		{
+			"id": "gs-BN2-131-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 452,
+				"outputTokens": 7694,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023308,
+			"cost": 0.023308,
+			"latencyMs": 46516
+		},
+		{
+			"id": "gs-BN3-119-G",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 537,
+				"outputTokens": 846,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0028065,
+			"cost": 0.0028065,
+			"latencyMs": 5074
+		},
+		{
+			"id": "gs-BN3-154-E",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"E major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 512,
+				"outputTokens": 1018,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.00331,
+			"cost": 0.00331,
+			"latencyMs": 6296
+		},
+		{
+			"id": "gs-Funk1-114-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 395,
+				"outputTokens": 1546,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0048355,
+			"cost": 0.0048355,
+			"latencyMs": 8958
+		},
+		{
+			"id": "gs-Funk1-97-C",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 552,
+				"outputTokens": 1015,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.003321,
+			"cost": 0.003321,
+			"latencyMs": 5472
+		},
+		{
+			"id": "gs-Funk2-108-Eb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 523,
+				"outputTokens": 7695,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0233465,
+			"cost": 0.0233465,
+			"latencyMs": 46102
+		},
+		{
+			"id": "gs-Funk2-119-G",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 439,
+				"outputTokens": 7695,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0233045,
+			"cost": 0.0233045,
+			"latencyMs": 31116
+		},
+		{
+			"id": "gs-Funk3-112-C#",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 511,
+				"outputTokens": 2168,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0067595,
+			"cost": 0.0067595,
+			"latencyMs": 13268
+		},
+		{
+			"id": "gs-Funk3-98-A",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 525,
+				"outputTokens": 1028,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0033465,
+			"cost": 0.0033465,
+			"latencyMs": 5324
+		},
+		{
+			"id": "gs-Jazz1-130-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 458,
+				"outputTokens": 2377,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.00736,
+			"cost": 0.00736,
+			"latencyMs": 9429
+		},
+		{
+			"id": "gs-Jazz1-200-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 383,
+				"outputTokens": 579,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0019285,
+			"cost": 0.0019285,
+			"latencyMs": 3728
+		},
+		{
+			"id": "gs-Jazz2-110-Bb",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 584,
+				"outputTokens": 7697,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023383,
+			"cost": 0.023383,
+			"latencyMs": 47130
+		},
+		{
+			"id": "gs-Jazz2-187-F#",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"F# minor\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 433,
+				"outputTokens": 691,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0022895,
+			"cost": 0.0022895,
+			"latencyMs": 4601
+		},
+		{
+			"id": "gs-Rock1-130-A",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 326,
+				"outputTokens": 330,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001153,
+			"cost": 0.001153,
+			"latencyMs": 1875
+		},
+		{
+			"id": "gs-Rock1-90-C#",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 334,
+				"outputTokens": 509,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001694,
+			"cost": 0.001694,
+			"latencyMs": 3277
+		},
+		{
+			"id": "gs-Rock2-142-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 468,
+				"outputTokens": 6323,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.019203,
+			"cost": 0.019203,
+			"latencyMs": 26152
+		},
+		{
+			"id": "gs-Rock2-85-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 466,
+				"outputTokens": 4994,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.015215,
+			"cost": 0.015215,
+			"latencyMs": 19614
+		},
+		{
+			"id": "gs-SS1-100-C#",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 332,
+				"outputTokens": 436,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001474,
+			"cost": 0.001474,
+			"latencyMs": 2936
+		},
+		{
+			"id": "gs-SS1-68-E",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"E major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 329,
+				"outputTokens": 424,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0014365,
+			"cost": 0.0014365,
+			"latencyMs": 2154
+		},
+		{
+			"id": "gs-SS2-107-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 541,
+				"outputTokens": 1764,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0055625,
+			"cost": 0.0055625,
+			"latencyMs": 11451
+		},
+		{
+			"id": "gs-SS2-88-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 562,
+				"outputTokens": 4284,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.013133,
+			"cost": 0.013133,
+			"latencyMs": 18186
+		},
+		{
+			"id": "swd-01_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"C minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2430,
+				"outputTokens": 7698,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.024309,
+			"cost": 0.024309,
+			"latencyMs": 30529
+		},
+		{
+			"id": "swd-01_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 2677,
+				"outputTokens": 7694,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0244205,
+			"cost": 0.0244205,
+			"latencyMs": 45155
+		},
+		{
+			"id": "swd-02_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"G minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1298,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023746,
+			"cost": 0.023746,
+			"latencyMs": 31188
+		},
+		{
+			"id": "swd-02_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"G minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 979,
+				"outputTokens": 7701,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0235925,
+			"cost": 0.0235925,
+			"latencyMs": 49167
+		},
+		{
+			"id": "swd-03_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1707,
+				"outputTokens": 7698,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0239475,
+			"cost": 0.0239475,
+			"latencyMs": 46549
+		},
+		{
+			"id": "swd-04_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1915,
+				"outputTokens": 5689,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0180245,
+			"cost": 0.0180245,
+			"latencyMs": 37328
+		},
+		{
+			"id": "swd-04_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1968,
+				"outputTokens": 6355,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.020049,
+			"cost": 0.020049,
+			"latencyMs": 37572
+		},
+		{
+			"id": "swd-06_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1399,
+				"outputTokens": 7196,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0222875,
+			"cost": 0.0222875,
+			"latencyMs": 27800
+		},
+		{
+			"id": "swd-06_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1401,
+				"outputTokens": 7557,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0233715,
+			"cost": 0.0233715,
+			"latencyMs": 29518
+		},
+		{
+			"id": "swd-08_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 822,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023508,
+			"cost": 0.023508,
+			"latencyMs": 47773
+		},
+		{
+			"id": "swd-08_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 740,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023458,
+			"cost": 0.023458,
+			"latencyMs": 29974
+		},
+		{
+			"id": "swd-09_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1187,
+				"outputTokens": 6156,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0190615,
+			"cost": 0.0190615,
+			"latencyMs": 40880
+		},
+		{
+			"id": "swd-09_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1277,
+				"outputTokens": 7697,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0237295,
+			"cost": 0.0237295,
+			"latencyMs": 43607
+		},
+		{
+			"id": "swd-11_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1685,
+				"outputTokens": 3993,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0128215,
+			"cost": 0.0128215,
+			"latencyMs": 15644
+		},
+		{
+			"id": "swd-12_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1327,
+				"outputTokens": 5861,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0182465,
+			"cost": 0.0182465,
+			"latencyMs": 38173
+		},
+		{
+			"id": "swd-12_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"A minor\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1372,
+				"outputTokens": 4998,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.01568,
+			"cost": 0.01568,
+			"latencyMs": 19300
+		},
+		{
+			"id": "swd-13_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1165,
+				"outputTokens": 1378,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0047165,
+			"cost": 0.0047165,
+			"latencyMs": 8662
+		},
+		{
+			"id": "swd-13_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1089,
+				"outputTokens": 5549,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0171915,
+			"cost": 0.0171915,
+			"latencyMs": 33822
+		},
+		{
+			"id": "swd-14_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1751,
+				"outputTokens": 6490,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0203455,
+			"cost": 0.0203455,
+			"latencyMs": 24157
+		},
+		{
+			"id": "swd-14_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1192,
+				"outputTokens": 4595,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.014381,
+			"cost": 0.014381,
+			"latencyMs": 27543
+		},
+		{
+			"id": "swd-15_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1575,
+				"outputTokens": 638,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0027015,
+			"cost": 0.0027015,
+			"latencyMs": 2977
+		},
+		{
+			"id": "swd-15_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1629,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0239115,
+			"cost": 0.0239115,
+			"latencyMs": 47110
+		},
+		{
+			"id": "swd-16_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 857,
+				"outputTokens": 6870,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0210385,
+			"cost": 0.0210385,
+			"latencyMs": 39832
+		},
+		{
+			"id": "swd-16_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1045,
+				"outputTokens": 7696,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0236105,
+			"cost": 0.0236105,
+			"latencyMs": 43930
+		},
+		{
+			"id": "swd-17_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1396,
+				"outputTokens": 1212,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.004334,
+			"cost": 0.004334,
+			"latencyMs": 7529
+		},
+		{
+			"id": "swd-17_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1414,
+				"outputTokens": 4059,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.012884,
+			"cost": 0.012884,
+			"latencyMs": 23273
+		},
+		{
+			"id": "swd-18_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "{\"keys\":[{\"start\":0,\"key\":\"C minor\"}]}",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 644,
+				"outputTokens": 3860,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.011902,
+			"cost": 0.011902,
+			"latencyMs": 23784
+		},
+		{
+			"id": "swd-19_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 638,
+				"outputTokens": 765,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.002614,
+			"cost": 0.002614,
+			"latencyMs": 4704
+		},
+		{
+			"id": "swd-19_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 874,
+				"outputTokens": 1219,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.004094,
+			"cost": 0.004094,
+			"latencyMs": 6662
+		},
+		{
+			"id": "swd-22_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"F# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 751,
+				"outputTokens": 7699,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0234725,
+			"cost": 0.0234725,
+			"latencyMs": 29910
+		},
+		{
+			"id": "swd-22_SC06",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 888,
+				"outputTokens": 7694,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023526,
+			"cost": 0.023526,
+			"latencyMs": 29433
+		},
+		{
+			"id": "swd-24_HU33",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\": [{\"start\": 0, \"key\": \"G major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 1368,
+				"outputTokens": 7703,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023793,
+			"cost": 0.023793,
+			"latencyMs": 43113
+		},
+		{
+			"id": "s53-fifth-voice-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 665,
+				"outputTokens": 557,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0020035,
+			"cost": 0.0020035,
+			"latencyMs": 3540
+		},
+		{
+			"id": "s53-fifth-voice-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 674,
+				"outputTokens": 600,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.002137,
+			"cost": 0.002137,
+			"latencyMs": 4249
+		},
+		{
+			"id": "s53-fifth-voice-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 805,
+				"outputTokens": 7648,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0233465,
+			"cost": 0.0233465,
+			"latencyMs": 30264
+		},
+		{
+			"id": "s53-fifth-voice-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 855,
+				"outputTokens": 627,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0023085,
+			"cost": 0.0023085,
+			"latencyMs": 4023
+		},
+		{
+			"id": "s53-blues-sevenths-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 682,
+				"outputTokens": 4813,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.01478,
+			"cost": 0.01478,
+			"latencyMs": 25246
+		},
+		{
+			"id": "s53-blues-sevenths-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 690,
+				"outputTokens": 7138,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.021759,
+			"cost": 0.021759,
+			"latencyMs": 27338
+		},
+		{
+			"id": "s53-blues-sevenths-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 868,
+				"outputTokens": 6203,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.019043,
+			"cost": 0.019043,
+			"latencyMs": 26265
+		},
+		{
+			"id": "s53-blues-sevenths-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 779,
+				"outputTokens": 1059,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0035665,
+			"cost": 0.0035665,
+			"latencyMs": 5107
+		},
+		{
+			"id": "s53-minor-major-five-Am",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 650,
+				"outputTokens": 313,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001264,
+			"cost": 0.001264,
+			"latencyMs": 2768
+		},
+		{
+			"id": "s53-minor-major-five-Cm",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"C minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 642,
+				"outputTokens": 415,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.001566,
+			"cost": 0.001566,
+			"latencyMs": 3368
+		},
+		{
+			"id": "s53-minor-major-five-F#m",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 709,
+				"outputTokens": 555,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0020195,
+			"cost": 0.0020195,
+			"latencyMs": 2522
+		},
+		{
+			"id": "s53-minor-major-five-Bbm",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"A# minor\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 696,
+				"outputTokens": 7697,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.023439,
+			"cost": 0.023439,
+			"latencyMs": 25782
+		},
+		{
+			"id": "s53-rest-on-five-D",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"D major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 553,
+				"outputTokens": 796,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0026645,
+			"cost": 0.0026645,
+			"latencyMs": 4766
+		},
+		{
+			"id": "s53-rest-on-five-F",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"F major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 576,
+				"outputTokens": 404,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0015,
+			"cost": 0.0015,
+			"latencyMs": 2444
+		},
+		{
+			"id": "s53-rest-on-five-Ab",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"G# major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 598,
+				"outputTokens": 4409,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.013526,
+			"cost": 0.013526,
+			"latencyMs": 19191
+		},
+		{
+			"id": "s53-rest-on-five-B",
+			"model": "google/gemini-3-flash",
+			"pass": 1,
+			"text": "```json\n{\"keys\":[{\"start\":0,\"key\":\"B major\"}]}\n```",
+			"keys": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"parseError": null,
+			"apiError": null,
+			"finishReason": "stop",
+			"usage": {
+				"inputTokens": 639,
+				"outputTokens": 893,
+				"reasoningTokens": 0
+			},
+			"gatewayCost": 0.0029985,
+			"cost": 0.0029985,
+			"latencyMs": 4745
+		}
+	]
+}

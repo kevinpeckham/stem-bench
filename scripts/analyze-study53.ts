@@ -320,6 +320,27 @@ const swdArms = (["detector", "rule", ...(pilot ? ["llm", "hybrid"] : [])] as Ar
 res.push(["P12 Winterreise: every arm under 70 %", swdArms.every((r) => r.p < 0.7), swdArms.map((r) => pct(r.exact, r.n)).join(", ")]);
 for (const [name, ok, detail] of res) out(`  ${ok === null ? "—" : ok ? "right" : "WRONG"}  ${name}: ${detail}`);
 
+// ---- Post hoc, labelled (added after registration on the app's word, 2026-11-30): production's
+// shipped fallback (stem-shovel src/lib/server/chordsKey.ts at 498ffeb4) keeps the detector's key
+// when the model fails or does not parse, where the registered hybrid falls back to the rule's.
+out();
+out("== Post hoc (not registered): production's shipped fallback, the detector's key when the model fails ==");
+if (pilot) {
+	const branch = items.filter((i) => arms.get(i.id)!.rule.margin < SURE && pilot.recs.has(i.id) && !pilot.recs.get(i.id)!.keys);
+	out(`  unsure items whose model answer failed or did not parse: ${branch.length}${branch.length ? ` (${branch.map((i) => i.id).join(", ")})` : ""}`);
+	for (const [name, f] of SETS) {
+		const set = items.filter(f).filter((i) => i.truth.opening);
+		let x = 0;
+		for (const it of set) {
+			const a = arms.get(it.id)!;
+			const rec = pilot.recs.get(it.id);
+			const k = a.rule.margin >= SURE ? a.rule.keys : rec?.keys ? rec.keys : a.detector;
+			if (isExact(it, k)) x++;
+		}
+		out(`  ${name}: production hybrid ${x}/${set.length} ${pct(x, set.length)} vs registered hybrid ${share(set, "hybrid").exact}/${set.length}`);
+	}
+}
+
 writeFileSync(`${root}results/analysis-study53.txt`, `${lines.join("\n")}\n`);
 console.log(lines.join("\n"));
 void existsSync;

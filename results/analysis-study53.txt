@@ -1,0 +1,256 @@
+Study 53 — the key from the chords: analysis
+items: 129 (97 typed, 32 synthetic)
+model passes present: gemini-3-flash-p1 (129 calls)
+
+== Q1. Opening key: exact, MIREX weighted, error classes (llm/hybrid = the pilot pass) ==
+-- songs (MMKK, Josh Woodward, JAAH, GuitarSet)
+  detector     exact  41/49    83.7 %  weighted 0.863  errors fifth 2, fourth 1, relative 1, other 4
+  detectorMix  exact  40/49    81.6 %  weighted 0.843  errors fifth 2, fourth 1, relative 1, other 5
+  rule         exact  47/49    95.9 %  weighted 0.963  errors parallel 1, other 1
+  llm          exact  46/49    93.9 %  weighted 0.951  errors relative 2, other 1
+  hybrid       exact  46/49    93.9 %  weighted 0.955  errors relative 2, parallel 1
+-- Winterreise
+  detector     exact  28/48    58.3 %  weighted 0.706  errors fifth 10, relative 1, parallel 3, other 6
+  detectorMix  exact  28/48    58.3 %  weighted 0.706  errors fifth 10, relative 1, parallel 3, other 6
+  rule         exact  44/48    91.7 %  weighted 0.929  errors parallel 3, other 1
+  llm          exact  43/48    89.6 %  weighted 0.915  errors relative 1, parallel 3, other 1
+  hybrid       exact  44/48    91.7 %  weighted 0.931  errors relative 1, parallel 2, other 1
+-- synthetic
+  detector     exact  28/32    87.5 %  weighted 0.938  errors fifth 4
+  detectorMix  exact  28/32    87.5 %  weighted 0.938  errors fifth 4
+  rule         exact  30/32    93.8 %  weighted 0.956  errors relative 2
+  llm          exact  32/32   100.0 %  weighted 1.000  errors none
+  hybrid       exact  32/32   100.0 %  weighted 1.000  errors none
+-- all typed
+  detector     exact  69/97    71.1 %  weighted 0.786  errors fifth 12, fourth 1, relative 2, parallel 3, other 10
+  detectorMix  exact  68/97    70.1 %  weighted 0.775  errors fifth 12, fourth 1, relative 2, parallel 3, other 11
+  rule         exact  91/97    93.8 %  weighted 0.946  errors parallel 4, other 2
+  llm          exact  89/97    91.8 %  weighted 0.933  errors relative 3, parallel 3, other 2
+  hybrid       exact  90/97    92.8 %  weighted 0.943  errors relative 3, parallel 3, other 1
+
+-- by group (opening exact: detector / rule / llm / hybrid)
+  mmkk         7/7  7/7  7/7  7/7
+  jw           10/10  8/10  9/10  8/10
+  jaah         2/2  2/2  2/2  2/2
+  guitarset    22/30  30/30  28/30  29/30
+  winterreise  28/48  44/48  43/48  44/48
+  synthetic    28/32  30/32  32/32  32/32
+
+-- per item (typed songs and Winterreise): truth | detector | rule (margin) | llm
+  mmkk-eat-all-the-clocks      E minor    | E minor +2ch               | E minor                    (0.173) | E minor
+  mmkk-i-liked-you-wild        F major    | F major                    | F major                    (0.184) | F major
+  mmkk-interbellum             C major    | C major +1ch               | C major +1ch               (0.280) | C major
+  mmkk-letter-lands            F♯ major   | F♯ major +2ch              | F♯ major                   (0.205) | F♯ major
+  mmkk-mop-heart               A major    | A major +1ch               | A major +1ch               (0.187) | A major +1ch
+  mmkk-peaceful-dreams         D major    | D major                    | D major                    (0.086) | D major
+  mmkk-the-bells               G major    | G major +1ch               | G major                    (0.017) | G major
+  jw-let-it-in                 D minor    | D minor +2ch               | D major [parallel] +1ch    (0.335) | D minor
+  jw-same-boat                 F♯ major   | F♯ major                   | F♯ major                   (0.084) | F♯ major
+  jw-cherubs                   D major    | D major +2ch               | D major +1ch               (0.073) | D major
+  jw-california-lullabye       A major    | A major                    | A major                    (0.031) | A major
+  jw-afterglow                 A major    | A major                    | A major                    (0.223) | A major
+  jw-gravity                   F major    | F major                    | F major                    (0.098) | F major
+  jw-my-favorite-regret        D major    | D major                    | D major                    (0.186) | D major
+  jw-im-letting-go             A minor    | A minor +2ch               | F major [other] +1ch       (0.024) | C major [relative]
+  jw-swansong                  A♭ major   | A♭ major +1ch              | A♭ major                   (0.080) | A♭ major
+  jw-goodbye-to-spring         B♭ major   | B♭ major +1ch              | B♭ major                   (0.052) | B♭ major
+  jaah-dippermouth-blues       C major    | C major                    | C major                    (0.347) | C major
+  jaah-livery-stable-blues     E♭ major   | E♭ major                   | E♭ major                   (0.463) | E♭ major
+  gs-BN1-129-Eb                E♭ major   | E♭ major                   | E♭ major                   (0.291) | E♭ major
+  gs-BN1-147-Gb                F♯ major   | F♯ major                   | F♯ major                   (0.229) | F♯ major
+  gs-BN2-131-B                 B minor    | G major [other]            | B minor                    (0.103) | B minor
+  gs-BN2-166-Ab                A♭ minor   | A♭ minor                   | A♭ minor                   (0.092) | B major [relative]
+  gs-BN3-119-G                 G major    | G major                    | G major                    (0.218) | G major
+  gs-BN3-154-E                 E major    | E major                    | E major                    (0.109) | E major
+  gs-Funk1-114-Ab              A♭ major   | A♭ major                   | A♭ major                   (0.231) | A♭ major
+  gs-Funk1-97-C                C major    | G minor [other]            | C major                    (0.250) | C major
+  gs-Funk2-108-Eb              E♭ minor   | F♯ major [relative] +1ch   | E♭ minor                   (0.213) | B major [other]
+  gs-Funk2-119-G               G minor    | G minor                    | G minor                    (0.182) | G minor
+  gs-Funk3-112-C#              C♯ major   | C♯ major                   | C♯ major                   (0.146) | C♯ major
+  gs-Funk3-98-A                A major    | A major                    | A major                    (0.113) | A major
+  gs-Jazz1-130-D               D major    | D major                    | D major                    (0.314) | D major
+  gs-Jazz1-200-B               B major    | B major                    | B major                    (0.344) | B major
+  gs-Jazz2-110-Bb              B♭ minor   | B♭ minor                   | B♭ minor                   (0.130) | B♭ minor
+  gs-Jazz2-187-F#              F♯ minor   | F♯ minor                   | F♯ minor                   (0.374) | F♯ minor
+  gs-Jazz3-137-Eb              E♭ major   | G minor [other]            | E♭ major                   (0.012) | E♭ major
+  gs-Jazz3-150-C               C major    | G major [fifth]            | C major                    (0.069) | C major
+  gs-Rock1-130-A               A major    | A major                    | A major                    (0.310) | A major
+  gs-Rock1-90-C#               C♯ major   | C♯ major                   | C♯ major                   (0.313) | C♯ major
+  gs-Rock2-142-D               D minor    | G minor [fourth]           | D minor                    (0.182) | D minor
+  gs-Rock2-85-F                F minor    | F minor                    | F minor                    (0.155) | F minor
+  gs-Rock3-117-Bb              B♭ major   | B♭ major                   | B♭ major                   (0.052) | B♭ major
+  gs-Rock3-148-C               C major    | G major [fifth]            | C major                    (0.073) | C major
+  gs-SS1-100-C#                C♯ major   | C♯ major                   | C♯ major                   (0.314) | C♯ major
+  gs-SS1-68-E                  E major    | E major                    | E major                    (0.285) | E major
+  gs-SS2-107-Ab                A♭ minor   | A♭ minor                   | A♭ minor                   (0.200) | A♭ minor
+  gs-SS2-88-F                  F minor    | F minor                    | F minor                    (0.174) | F minor
+  gs-SS3-84-Bb                 B♭ major   | B♭ major                   | B♭ major                   (0.085) | B♭ major
+  gs-SS3-98-C                  C major    | E minor [other] +1ch       | C major                    (0.040) | C major
+  swd-01_HU33                  C minor    | C minor +2ch               | C minor +2ch               (0.267) | C minor
+  swd-01_SC06                  C minor    | C minor +2ch               | C minor +2ch               (0.240) | C minor
+  swd-02_HU33                  G minor    | D minor [fifth] +1ch       | G minor                    (0.134) | G minor
+  swd-02_SC06                  G minor    | D minor [fifth] +2ch       | G minor                    (0.227) | G minor
+  swd-03_HU33                  D minor    | A minor [fifth] +5ch       | D minor                    (0.100) | D minor
+  swd-03_SC06                  E♭ minor   | B♭ minor [fifth] +2ch      | E♭ minor                   (0.076) | F♯ major [relative]
+  swd-04_HU33                  A minor    | A minor +1ch               | A minor                    (0.346) | A minor
+  swd-04_SC06                  B♭ minor   | B♭ minor                   | B♭ minor                   (0.362) | B♭ minor
+  swd-05_HU33                  E major    | B major [fifth]            | E major +2ch               (0.085) | E major
+  swd-05_SC06                  D major    | A major [fifth] +2ch       | D major +2ch               (0.011) | D major
+  swd-06_HU33                  D minor    | D minor +5ch               | D minor                    (0.304) | D minor
+  swd-06_SC06                  D minor    | D minor +4ch               | D minor                    (0.345) | D minor
+  swd-07_HU33                  D minor    | D minor +4ch               | D minor +2ch               (0.100) | D minor
+  swd-07_SC06                  D minor    | D minor +5ch               | A major [other] +1ch       (0.036) | C♯ minor [other] +4ch
+  swd-08_HU33                  F minor    | C major [other] +1ch       | F minor +1ch               (0.196) | F major [parallel]
+  swd-08_SC06                  F minor    | F major [parallel]         | F minor +1ch               (0.108) | F major [parallel]
+  swd-09_HU33                  A minor    | A minor                    | A minor                    (0.285) | A minor
+  swd-09_SC06                  A minor    | A minor +2ch               | A minor                    (0.250) | A minor
+  swd-10_HU33                  B minor    | B minor                    | B minor                    (0.095) | B minor
+  swd-10_SC06                  B♭ minor   | B♭ major [parallel] +7ch   | B♭ minor                   (0.078) | B♭ minor
+  swd-11_HU33                  G major    | G major +1ch               | G major +3ch               (0.060) | G major
+  swd-11_SC06                  G major    | E minor [relative] +2ch    | G major +1ch               (0.226) | G major
+  swd-12_HU33                  B minor    | B minor +2ch               | B minor                    (0.210) | B minor
+  swd-12_SC06                  A minor    | A minor +2ch               | A minor                    (0.146) | A minor
+  swd-13_HU33                  C major    | C major +4ch               | C major                    (0.189) | C major
+  swd-13_SC06                  C♯ major   | C♯ major +4ch              | C♯ major                   (0.149) | C♯ major
+  swd-14_HU33                  B minor    | B minor +3ch               | B minor                    (0.218) | B minor
+  swd-14_SC06                  B♭ minor   | F major [other] +2ch       | B♭ minor                   (0.211) | B♭ minor
+  swd-15_HU33                  B minor    | B minor +3ch               | B minor                    (0.243) | B minor
+  swd-15_SC06                  B♭ minor   | B♭ minor +2ch              | B♭ minor                   (0.278) | B♭ minor
+  swd-16_HU33                  D major    | A major [fifth]            | D major                    (0.128) | D major
+  swd-16_SC06                  C♯ major   | C♯ minor [parallel] +1ch   | C♯ minor [parallel] +1ch   (0.252) | C♯ major
+  swd-17_HU33                  D major    | D major +3ch               | D major                    (0.147) | D major
+  swd-17_SC06                  C major    | C major +3ch               | C major                    (0.209) | C major
+  swd-18_HU33                  D minor    | D minor                    | D minor                    (0.098) | D minor
+  swd-18_SC06                  C minor    | C minor                    | C minor                    (0.162) | C minor
+  swd-19_HU33                  A major    | A major                    | A major                    (0.110) | A major
+  swd-19_SC06                  G major    | D major [fifth]            | G major                    (0.132) | G major
+  swd-20_HU33                  F minor    | F minor +3ch               | F minor +2ch               (0.077) | F minor
+  swd-20_SC06                  F minor    | F minor +4ch               | F minor +2ch               (0.027) | F minor
+  swd-21_HU33                  F major    | C major [fifth] +4ch       | F major +2ch               (0.009) | F major
+  swd-21_SC06                  E♭ major   | E♭ major +4ch              | E♭ major +2ch              (0.090) | E♭ major
+  swd-22_HU33                  F♯ minor   | C♯ major [other] +1ch      | F♯ minor +1ch              (0.130) | F♯ minor
+  swd-22_SC06                  F minor    | C major [other]            | F minor                    (0.103) | F minor
+  swd-23_HU33                  G major    | D major [fifth] +5ch       | G major +2ch               (0.085) | G major +2ch
+  swd-23_SC06                  G major    | G major +4ch               | G major +2ch               (0.078) | G major +2ch
+  swd-24_HU33                  G minor    | D major [other]            | G major [parallel] +3ch    (0.185) | G major [parallel]
+  swd-24_SC06                  G minor    | D major [other] +1ch       | G major [parallel] +3ch    (0.067) | G minor
+
+== Q2. The rule by margin band (opening exact) ==
+-- songs (MMKK, Josh Woodward, JAAH, GuitarSet): margin >= 0.1: 32/33 97.0 % right (67.3 % of items sure); < 0.1: 15/16 93.8 % right
+     0-0.05    4/5 80.0 %
+     0.05-0.1  11/11 100.0 %
+     0.1-0.2   13/13 100.0 %
+     0.2+      19/20 95.0 %
+-- Winterreise: margin >= 0.1: 30/32 93.8 % right (66.7 % of items sure); < 0.1: 14/16 87.5 % right
+     0-0.05    3/4 75.0 %
+     0.05-0.1  11/12 91.7 %
+     0.1-0.2   14/15 93.3 %
+     0.2+      16/17 94.1 %
+-- synthetic: margin >= 0.1: 16/16 100.0 % right (50.0 % of items sure); < 0.1: 14/16 87.5 % right
+     0-0.05    14/16 87.5 %
+     0.1-0.2   8/8 100.0 %
+     0.2+      8/8 100.0 %
+-- all typed: margin >= 0.1: 62/65 95.4 % right (67.0 % of items sure); < 0.1: 29/32 90.6 % right
+     0-0.05    7/9 77.8 %
+     0.05-0.1  22/23 95.7 %
+     0.1-0.2   27/28 96.4 %
+     0.2+      35/37 94.6 %
+-- observation, not a gate: other sure-margins on the songs and on all typed items (share sure, right among sure)
+   songs (MMKK, Josh Woodward, JAAH, GuitarSet): 0: 100.0 % sure, 95.9 % right | 0.02: 95.9 % sure, 95.7 % right | 0.05: 89.8 % sure, 97.7 % right | 0.08: 77.6 % sure, 97.4 % right | 0.1: 67.3 % sure, 97.0 % right | 0.12: 61.2 % sure, 96.7 % right | 0.15: 57.1 % sure, 96.4 % right | 0.2: 40.8 % sure, 95.0 % right | 0.25: 24.5 % sure, 91.7 % right | 0.3: 18.4 % sure, 88.9 % right
+   all typed: 0: 100.0 % sure, 93.8 % right | 0.02: 95.9 % sure, 93.5 % right | 0.05: 90.7 % sure, 95.5 % right | 0.08: 78.4 % sure, 96.1 % right | 0.1: 67.0 % sure, 95.4 % right | 0.12: 59.8 % sure, 94.8 % right | 0.15: 50.5 % sure, 93.9 % right | 0.2: 38.1 % sure, 94.6 % right | 0.25: 20.6 % sure, 90.0 % right | 0.3: 13.4 % sure, 92.3 % right
+
+== Q3. Where the rule is unsure (margin < 0.1): the model against the rule; hybrid, rule and model overall ==
+-- pass gemini-3-flash-p1
+  songs (MMKK, Josh Woodward, JAAH, GuitarSet): unsure items 16; rule right 15, model right 14; only rule 1, only model 0; exact McNemar p = 1.0000
+  Winterreise: unsure items 16; rule right 14, model right 14; only rule 1, only model 1; exact McNemar p = 1.0000
+  synthetic: unsure items 16; rule right 14, model right 16; only rule 0, only model 2; exact McNemar p = 0.5000
+  all typed: unsure items 32; rule right 29, model right 28; only rule 2, only model 1; exact McNemar p = 1.0000
+  calls 129, unparsed or failed 0 (0.0 %), spend $1.6494; mean per call $0.01279; mean tokens in 1001, out 4095 (reasoning 0)
+  songs (MMKK, Josh Woodward, JAAH, GuitarSet) (items with the call made, 49): rule 47/49 95.9 % (w 0.963) | llm 46/49 93.9 % (w 0.951) | hybrid 46/49 93.9 % (w 0.955); cost per song: model-on-every-item $0.01039, hybrid $0.00353
+  Winterreise (items with the call made, 48): rule 44/48 91.7 % (w 0.929) | llm 43/48 89.6 % (w 0.915) | hybrid 44/48 91.7 % (w 0.931); cost per song: model-on-every-item $0.01912, hybrid $0.00715
+  synthetic (items with the call made, 32): rule 30/32 93.8 % (w 0.956) | llm 32/32 100.0 % (w 1.000) | hybrid 32/32 100.0 % (w 1.000); cost per song: model-on-every-item $0.00695, hybrid $0.00264
+  all typed (items with the call made, 97): rule 91/97 93.8 % (w 0.946) | llm 89/97 91.8 % (w 0.933) | hybrid 90/97 92.8 % (w 0.943); cost per song: model-on-every-item $0.01471, hybrid $0.00532
+
+== Q4. Key changes ==
+-- false changes on items whose truth holds one key (changes reported per song; share with any)
+  songs (MMKK, Josh Woodward, JAAH, GuitarSet) [47 single-key]: detector 0.319 (10/47) | detectorMix 0.298 (10/47) | rule 0.064 (3/47) | llm 0.000 (0/47) | hybrid 0.021 (1/47)
+  Winterreise [6 single-key]: detector 1.167 (4/6) | detectorMix 1.167 (4/6) | rule 1.000 (2/6) | llm 0.000 (0/6) | hybrid 0.500 (1/6)
+  synthetic [28 single-key]: detector 0.286 (4/28) | detectorMix 0.286 (4/28) | rule 0.000 (0/28) | llm 0.000 (0/28) | hybrid 0.000 (0/28)
+  all typed [53 single-key]: detector 0.415 (14/53) | detectorMix 0.396 (14/53) | rule 0.170 (5/53) | llm 0.000 (0/53) | hybrid 0.075 (2/53)
+-- truth changes found (within 10 s, to the same key) on items whose changes are graded
+  songs (MMKK, Josh Woodward, JAAH, GuitarSet) [1 items]: detector 1/1 found, 1 reported (1 near a boundary) on 1 | detectorMix 1/1 found, 2 reported (1 near a boundary) on 1 | rule 1/1 found, 1 reported (1 near a boundary) on 1 | llm 1/1 found, 1 reported (1 near a boundary) on 1 | hybrid 1/1 found, 1 reported (1 near a boundary) on 1
+  Winterreise [42 items]: detector 26/97 found, 96 reported (85 near a boundary) on 42 | detectorMix 26/97 found, 96 reported (85 near a boundary) on 42 | rule 15/97 found, 31 reported (31 near a boundary) on 42 | llm 2/97 found, 8 reported (8 near a boundary) on 42 | hybrid 9/97 found, 17 reported (17 near a boundary) on 42
+  synthetic [4 items]: detector 3/4 found, 4 reported (4 near a boundary) on 4 | detectorMix 3/4 found, 4 reported (4 near a boundary) on 4 | rule 1/4 found, 4 reported (4 near a boundary) on 4 | llm 4/4 found, 4 reported (4 near a boundary) on 4 | hybrid 4/4 found, 4 reported (4 near a boundary) on 4
+  all typed [43 items]: detector 27/98 found, 97 reported (86 near a boundary) on 43 | detectorMix 27/98 found, 98 reported (86 near a boundary) on 43 | rule 16/98 found, 32 reported (32 near a boundary) on 43 | llm 3/98 found, 9 reported (9 near a boundary) on 43 | hybrid 10/98 found, 18 reported (18 near a boundary) on 43
+
+== Q5. The synthetic classes: opening right of four (detector / rule / llm / hybrid), and changes ==
+  fifth-voice          0/4 (fifth 4) | 4/4 | 4/4 | 4/4  margins 0.154, 0.151, 0.164, 0.148  changes 0000/0000/0000/0000
+  relative-tie         4/4 | 4/4 | 4/4 | 4/4  margins 0.037, 0.020, 0.023, 0.027  changes 0000/0000/0000/0000
+  one-four-vamp        4/4 | 4/4 | 4/4 | 4/4  margins 0.011, 0.015, 0.018, 0.023  changes 0000/0000/0000/0000
+  blues-sevenths       4/4 | 4/4 | 4/4 | 4/4  margins 0.259, 0.256, 0.244, 0.253  changes 0000/0000/0000/0000
+  minor-major-five     4/4 | 4/4 | 4/4 | 4/4  margins 0.323, 0.309, 0.302, 0.317  changes 0000/0000/0000/0000
+  borrowed-chords      4/4 | 4/4 | 4/4 | 4/4  margins 0.018, 0.047, 0.034, 0.018  changes 0000/0000/0000/0000
+  modulation-up-tone   4/4 | 2/4 (relative 2) | 4/4 | 4/4  margins 0.012, 0.002, 0.008, 0.003  changes 1111/1111/1111/1111
+    modulation found: detector 3/4, rule 1/4, llm 4/4, hybrid 4/4
+  rest-on-five         4/4 | 4/4 | 4/4 | 4/4  margins 0.140, 0.132, 0.144, 0.171  changes 2222/0000/0000/0000
+-- per synthetic item: truth | detector | rule (margin) | llm
+  s53-fifth-voice-D                  D major@0              | A major@0                      | D major@0                  (0.154) | D major@0
+  s53-fifth-voice-F                  F major@0              | C major@0                      | F major@0                  (0.151) | F major@0
+  s53-fifth-voice-Ab                 A♭ major@0             | E♭ major@0                     | A♭ major@0                 (0.164) | A♭ major@0
+  s53-fifth-voice-B                  B major@0              | F♯ major@0                     | B major@0                  (0.148) | B major@0
+  s53-relative-tie-D                 D major@0              | D major@0                      | D major@0                  (0.037) | D major@0
+  s53-relative-tie-F                 F major@0              | F major@0                      | F major@0                  (0.020) | F major@0
+  s53-relative-tie-Ab                A♭ major@0             | A♭ major@0                     | A♭ major@0                 (0.023) | A♭ major@0
+  s53-relative-tie-B                 B major@0              | B major@0                      | B major@0                  (0.027) | B major@0
+  s53-one-four-vamp-D                D major@0              | D major@0                      | D major@0                  (0.011) | D major@0
+  s53-one-four-vamp-F                F major@0              | F major@0                      | F major@0                  (0.015) | F major@0
+  s53-one-four-vamp-Ab               A♭ major@0             | A♭ major@0                     | A♭ major@0                 (0.018) | A♭ major@0
+  s53-one-four-vamp-B                B major@0              | B major@0                      | B major@0                  (0.023) | B major@0
+  s53-blues-sevenths-D               D major@0              | D major@0                      | D major@0                  (0.259) | D major@0
+  s53-blues-sevenths-F               F major@0              | F major@0                      | F major@0                  (0.256) | F major@0
+  s53-blues-sevenths-Ab              A♭ major@0             | A♭ major@0                     | A♭ major@0                 (0.244) | A♭ major@0
+  s53-blues-sevenths-B               B major@0              | B major@0                      | B major@0                  (0.253) | B major@0
+  s53-minor-major-five-Am            A minor@0              | A minor@0                      | A minor@0                  (0.323) | A minor@0
+  s53-minor-major-five-Cm            C minor@0              | C minor@0                      | C minor@0                  (0.309) | C minor@0
+  s53-minor-major-five-F#m           F♯ minor@0             | F♯ minor@0                     | F♯ minor@0                 (0.302) | F♯ minor@0
+  s53-minor-major-five-Bbm           B♭ minor@0             | B♭ minor@0                     | B♭ minor@0                 (0.317) | B♭ minor@0
+  s53-borrowed-chords-D              D major@0              | D major@0                      | D major@0                  (0.018) | D major@0
+  s53-borrowed-chords-F              F major@0              | F major@0                      | F major@0                  (0.047) | F major@0
+  s53-borrowed-chords-Ab             A♭ major@0             | A♭ major@0                     | A♭ major@0                 (0.034) | A♭ major@0
+  s53-borrowed-chords-B              B major@0              | B major@0                      | B major@0                  (0.018) | B major@0
+  s53-modulation-up-tone-D           D major@0>E major@60   | D major@0>E major@60           | D major@0>C♯ minor@60      (0.012) | D major@0>E major@60
+  s53-modulation-up-tone-F           F major@0>G major@53   | F major@0>G major@50           | D minor@0>E minor@50       (0.002) | F major@0>G major@53
+  s53-modulation-up-tone-Ab          A♭ major@0>B♭ major@48 | A♭ major@0>B♭ major@50         | F minor@0>G minor@50       (0.008) | A♭ major@0>B♭ major@48
+  s53-modulation-up-tone-B           B major@0>C♯ major@44  | B major@0>B♭ minor@40          | B major@0>C♯ major@40      (0.003) | B major@0>C♯ major@44
+  s53-rest-on-five-D                 D major@0              | D major@0>A major@40>D major@70 | D major@0                  (0.140) | D major@0
+  s53-rest-on-five-F                 F major@0              | F major@0>C major@30>F major@60 | F major@0                  (0.132) | F major@0
+  s53-rest-on-five-Ab                A♭ major@0             | A♭ major@0>E♭ major@30>A♭ major@60 | A♭ major@0                 (0.144) | A♭ major@0
+  s53-rest-on-five-B                 B major@0              | B major@0>F♯ major@30>B major@50 | B major@0                  (0.171) | B major@0
+
+== Decision rules (registered) ==
+S53-D1 PASS: rule 95.9 % vs detector 83.7 % (Δ 12.2 pts, need ≥ 5); weighted 0.963 vs 0.863; fifth-voice 4/4 (need ≥ 3)
+S53-D2 PASS: right at margin ≥ 0.1 32/33 97.0 % (need ≥ 90 %: yes); coverage 67.3 % (need ≥ 40 %: yes)
+S53-D3 FAIL (pilot): unsure items 48: model right 44, rule right 43 (need model > rule); songs set hybrid 46/49 vs rule 47/49 (need ≥)
+S53-D4 FAIL (pilot): songs set model 93.9 % vs hybrid 93.9 % (Δ 0.0 pts, need ≥ 5)
+S53-D5 FAIL: false changes per single-key song (81): rule 0.111, detector 0.370 (rule ≤ detector and ≤ 0.2); synthetic modulations found by the rule 1/4 (need ≥ 3)
+
+== Predictions ==
+  right  P1 rule ≥ detector + 10 pts (songs): 12.2 pts
+  WRONG  P2 detector's commonest error fifth or fourth: other
+  WRONG  P3 rule's commonest error relative: parallel
+  right  P4 ≥ 90 % right at margin ≥ 0.1: 97.0 %
+  right  P5 ≥ 30 % of songs under 0.1: 32.7 %
+  WRONG  P6 model ≥ rule + 3 on unsure items: 44 vs 43
+  right  P11 ≤ 2 % of answers unparsed: 0/129
+  right  P7 rule's false changes < detector's: 0.111 vs 0.370
+  right  P8 fifth-voice: rule 4/4, detector ≤ 2/4: rule 4, detector 0
+  WRONG  P9 borrowed-chords: rule wrong on ≥ 2/4: 0 wrong
+  WRONG  P10 rule finds ≥ 3/4 modulations: 1
+  WRONG  P12 Winterreise: every arm under 70 %: 58.3 %, 91.7 %, 89.6 %, 91.7 %
+
+== Post hoc (not registered): production's shipped fallback, the detector's key when the model fails ==
+  unsure items whose model answer failed or did not parse: 0
+  songs (MMKK, Josh Woodward, JAAH, GuitarSet): production hybrid 46/49 93.9 % vs registered hybrid 46/49
+  Winterreise: production hybrid 44/48 91.7 % vs registered hybrid 44/48
+  synthetic: production hybrid 32/32 100.0 % vs registered hybrid 32/32
+  all typed: production hybrid 90/97 92.8 % vs registered hybrid 90/97

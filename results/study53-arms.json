@@ -1,0 +1,4341 @@
+{
+	"commit": "stem-shovel dab2b7eb",
+	"rows": [
+		{
+			"id": "mmkk-eat-all-the-clocks",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E minor"
+					}
+				],
+				"margin": 0.1725692208628463
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 50,
+					"value": "A major"
+				},
+				{
+					"start": 140,
+					"value": "E minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 30,
+					"value": "A major"
+				},
+				{
+					"start": 140,
+					"value": "E minor"
+				}
+			]
+		},
+		{
+			"id": "mmkk-i-liked-you-wild",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.18403908794788287
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "mmkk-interbellum",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					},
+					{
+						"start": 80,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.279914470578434
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 90,
+					"value": "A minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "E minor"
+				}
+			]
+		},
+		{
+			"id": "mmkk-letter-lands",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"margin": 0.20453031312458375
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				},
+				{
+					"start": 60,
+					"value": "D major"
+				},
+				{
+					"start": 70,
+					"value": "F♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				},
+				{
+					"start": 30,
+					"value": "F♯ minor"
+				}
+			]
+		},
+		{
+			"id": "mmkk-mop-heart",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					},
+					{
+						"start": 100,
+						"value": "B major"
+					}
+				],
+				"margin": 0.1865306122448979
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				},
+				{
+					"start": 100,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 80,
+					"value": "D minor"
+				},
+				{
+					"start": 100,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "mmkk-peaceful-dreams",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.08567774936061337
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "mmkk-the-bells",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					}
+				],
+				"margin": 0.01681503461918919
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 50,
+					"value": "C major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 50,
+					"value": "C major"
+				}
+			]
+		},
+		{
+			"id": "jw-let-it-in",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 10,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.3351931607683527
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 140,
+					"value": "F♯ minor"
+				},
+				{
+					"start": 150,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 140,
+					"value": "F♯ minor"
+				},
+				{
+					"start": 150,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "jw-same-boat",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"margin": 0.08438228438228422
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			]
+		},
+		{
+			"id": "jw-cherubs",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 140,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.0734288801139675
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 150,
+					"value": "B minor"
+				},
+				{
+					"start": 240,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 150,
+					"value": "B minor"
+				},
+				{
+					"start": 240,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "jw-california-lullabye",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"margin": 0.03074074074074038
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "jw-afterglow",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"margin": 0.22282120395327945
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "jw-gravity",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.09764846552411333
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "jw-my-favorite-regret",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.18635724331926853
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "jw-im-letting-go",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					},
+					{
+						"start": 50,
+						"value": "C major"
+					}
+				],
+				"margin": 0.024476242772699424
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 50,
+					"value": "C major"
+				},
+				{
+					"start": 180,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 50,
+					"value": "C major"
+				},
+				{
+					"start": 180,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "jw-swansong",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.07959109163928486
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 250,
+					"value": "C♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 250,
+					"value": "C♯ major"
+				}
+			]
+		},
+		{
+			"id": "jw-goodbye-to-spring",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"margin": 0.051945364238410854
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				},
+				{
+					"start": 220,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				},
+				{
+					"start": 220,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "jaah-dippermouth-blues",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.3466666666666666
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			]
+		},
+		{
+			"id": "jaah-livery-stable-blues",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"margin": 0.4628482972136223
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-BN1-129-Eb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"margin": 0.291304347826087
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-BN1-147-Gb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ major"
+					}
+				],
+				"margin": 0.22885572139303473
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			]
+		},
+		{
+			"id": "gs-BN2-131-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.10284810126582307
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "gs-BN2-166-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ minor"
+					}
+				],
+				"margin": 0.09188034188034197
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ minor"
+				}
+			]
+		},
+		{
+			"id": "gs-BN3-119-G",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					}
+				],
+				"margin": 0.21839080459770122
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "gs-BN3-154-E",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					}
+				],
+				"margin": 0.10861423220973776
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk1-114-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.23125
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk1-97-C",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.2499999999999999
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk2-108-Eb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ minor"
+					}
+				],
+				"margin": 0.21279373368146218
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				},
+				{
+					"start": 30,
+					"value": "B♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				},
+				{
+					"start": 30,
+					"value": "B♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk2-119-G",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.1824712643678162
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk3-112-C#",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.14594594594594604
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			]
+		},
+		{
+			"id": "gs-Funk3-98-A",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"margin": 0.11255924170616118
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz1-130-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.31380753138075346
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz1-200-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.3442622950819672
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz2-110-Bb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.1300813008130083
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz2-187-F#",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					}
+				],
+				"margin": 0.37387387387387394
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz3-137-Eb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					}
+				],
+				"margin": 0.01162790697674417
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Jazz3-150-C",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.0687732342007435
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock1-130-A",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"margin": 0.309623430962343
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock1-90-C#",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.31304347826086953
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock2-142-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.18150684931506866
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock2-85-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					}
+				],
+				"margin": 0.15503080082135534
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock3-117-Bb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"margin": 0.05232558139534903
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-Rock3-148-C",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.07321428571428572
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "gs-SS1-100-C#",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.31350482315112543
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				}
+			]
+		},
+		{
+			"id": "gs-SS1-68-E",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					}
+				],
+				"margin": 0.2850877192982454
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E major"
+				}
+			]
+		},
+		{
+			"id": "gs-SS2-107-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ minor"
+					}
+				],
+				"margin": 0.2002583979328166
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ minor"
+				}
+			]
+		},
+		{
+			"id": "gs-SS2-88-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					}
+				],
+				"margin": 0.17446808510638281
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F minor"
+				}
+			]
+		},
+		{
+			"id": "gs-SS3-84-Bb",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ major"
+					}
+				],
+				"margin": 0.08452138492871701
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				}
+			]
+		},
+		{
+			"id": "gs-SS3-98-C",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.040284360189573556
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 10,
+					"value": "C major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 10,
+					"value": "C major"
+				}
+			]
+		},
+		{
+			"id": "swd-01_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					},
+					{
+						"start": 220,
+						"value": "C major"
+					},
+					{
+						"start": 280,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.26702798042446785
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C minor"
+				},
+				{
+					"start": 220,
+					"value": "C major"
+				},
+				{
+					"start": 280,
+					"value": "C minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C minor"
+				},
+				{
+					"start": 220,
+					"value": "C major"
+				},
+				{
+					"start": 280,
+					"value": "C minor"
+				}
+			]
+		},
+		{
+			"id": "swd-01_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					},
+					{
+						"start": 230,
+						"value": "C major"
+					},
+					{
+						"start": 300,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.23958082218976412
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C minor"
+				},
+				{
+					"start": 230,
+					"value": "C major"
+				},
+				{
+					"start": 300,
+					"value": "C minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C minor"
+				},
+				{
+					"start": 230,
+					"value": "C major"
+				},
+				{
+					"start": 300,
+					"value": "C minor"
+				}
+			]
+		},
+		{
+			"id": "swd-02_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.13355704697986526
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 30,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 30,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "swd-02_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.22697368421052683
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 30,
+					"value": "C minor"
+				},
+				{
+					"start": 40,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 30,
+					"value": "C minor"
+				},
+				{
+					"start": 40,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "swd-03_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.10026126714565614
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 70,
+					"value": "C major"
+				},
+				{
+					"start": 90,
+					"value": "B♭ major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "D minor"
+				},
+				{
+					"start": 140,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 70,
+					"value": "C major"
+				},
+				{
+					"start": 90,
+					"value": "B♭ major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "D minor"
+				},
+				{
+					"start": 140,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "swd-03_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ minor"
+					}
+				],
+				"margin": 0.07579273008507338
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 60,
+					"value": "C♯ major"
+				},
+				{
+					"start": 110,
+					"value": "E♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 60,
+					"value": "C♯ major"
+				},
+				{
+					"start": 110,
+					"value": "E♭ minor"
+				}
+			]
+		},
+		{
+			"id": "swd-04_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.3464153275648948
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 120,
+					"value": "E minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 120,
+					"value": "E minor"
+				}
+			]
+		},
+		{
+			"id": "swd-04_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.361803084223013
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			]
+		},
+		{
+			"id": "swd-05_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E major"
+					},
+					{
+						"start": 80,
+						"value": "E minor"
+					},
+					{
+						"start": 120,
+						"value": "E major"
+					}
+				],
+				"margin": 0.08506385882811733
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "swd-05_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 90,
+						"value": "D minor"
+					},
+					{
+						"start": 130,
+						"value": "D major"
+					}
+				],
+				"margin": 0.011330092853034613
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "swd-06_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.304283054003724
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 70,
+					"value": "G minor"
+				},
+				{
+					"start": 80,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "D minor"
+				},
+				{
+					"start": 180,
+					"value": "F major"
+				},
+				{
+					"start": 220,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 70,
+					"value": "G minor"
+				},
+				{
+					"start": 80,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "D minor"
+				},
+				{
+					"start": 180,
+					"value": "F major"
+				},
+				{
+					"start": 220,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "swd-06_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.34549356223175914
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 60,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "D minor"
+				},
+				{
+					"start": 170,
+					"value": "C major"
+				},
+				{
+					"start": 210,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 60,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "D minor"
+				},
+				{
+					"start": 170,
+					"value": "C major"
+				},
+				{
+					"start": 210,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "swd-07_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 20,
+						"value": "A major"
+					},
+					{
+						"start": 130,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.09957750365114866
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 10,
+					"value": "A major"
+				},
+				{
+					"start": 110,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 130,
+					"value": "A minor"
+				},
+				{
+					"start": 160,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 10,
+					"value": "A major"
+				},
+				{
+					"start": 110,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 130,
+					"value": "A minor"
+				},
+				{
+					"start": 160,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "swd-07_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					},
+					{
+						"start": 140,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.03644602449530833
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 10,
+					"value": "A major"
+				},
+				{
+					"start": 40,
+					"value": "A♭ major"
+				},
+				{
+					"start": 50,
+					"value": "A major"
+				},
+				{
+					"start": 140,
+					"value": "A minor"
+				},
+				{
+					"start": 170,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				},
+				{
+					"start": 10,
+					"value": "A major"
+				},
+				{
+					"start": 40,
+					"value": "A♭ major"
+				},
+				{
+					"start": 50,
+					"value": "A major"
+				},
+				{
+					"start": 140,
+					"value": "A minor"
+				},
+				{
+					"start": 170,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "swd-08_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 40,
+						"value": "F major"
+					}
+				],
+				"margin": 0.19581859410430838
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "swd-08_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 40,
+						"value": "F major"
+					}
+				],
+				"margin": 0.10832091542947538
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "swd-09_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.28457711442786077
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			]
+		},
+		{
+			"id": "swd-09_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.24964285714285694
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "E major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F major"
+				},
+				{
+					"start": 120,
+					"value": "E major"
+				}
+			]
+		},
+		{
+			"id": "swd-10_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.0953671759487433
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B minor"
+				}
+			]
+		},
+		{
+			"id": "swd-10_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.0784671532846716
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				},
+				{
+					"start": 30,
+					"value": "F minor"
+				},
+				{
+					"start": 50,
+					"value": "C minor"
+				},
+				{
+					"start": 60,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 110,
+					"value": "F minor"
+				},
+				{
+					"start": 130,
+					"value": "C minor"
+				},
+				{
+					"start": 140,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 170,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ major"
+				},
+				{
+					"start": 30,
+					"value": "F minor"
+				},
+				{
+					"start": 50,
+					"value": "C minor"
+				},
+				{
+					"start": 60,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 110,
+					"value": "F minor"
+				},
+				{
+					"start": 130,
+					"value": "C minor"
+				},
+				{
+					"start": 140,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 170,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "swd-11_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 90,
+						"value": "C minor"
+					},
+					{
+						"start": 110,
+						"value": "G major"
+					},
+					{
+						"start": 220,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.06028414894604887
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 220,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 220,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "swd-11_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 200,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.22560702224891324
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 20,
+					"value": "G major"
+				},
+				{
+					"start": 200,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E minor"
+				},
+				{
+					"start": 20,
+					"value": "G major"
+				},
+				{
+					"start": 200,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "swd-12_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.21004566210045694
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 70,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 80,
+					"value": "B minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 70,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 80,
+					"value": "B minor"
+				}
+			]
+		},
+		{
+			"id": "swd-12_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.14584837545126375
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 70,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				},
+				{
+					"start": 70,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				}
+			]
+		},
+		{
+			"id": "swd-13_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.18916155419222894
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 30,
+					"value": "E♭ major"
+				},
+				{
+					"start": 40,
+					"value": "C major"
+				},
+				{
+					"start": 80,
+					"value": "B♭ major"
+				},
+				{
+					"start": 90,
+					"value": "E minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 30,
+					"value": "E♭ major"
+				},
+				{
+					"start": 40,
+					"value": "C major"
+				},
+				{
+					"start": 80,
+					"value": "B♭ major"
+				},
+				{
+					"start": 90,
+					"value": "E minor"
+				}
+			]
+		},
+		{
+			"id": "swd-13_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.14928343949044542
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				},
+				{
+					"start": 30,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 50,
+					"value": "C♯ major"
+				},
+				{
+					"start": 90,
+					"value": "E major"
+				},
+				{
+					"start": 100,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				},
+				{
+					"start": 30,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 50,
+					"value": "C♯ major"
+				},
+				{
+					"start": 90,
+					"value": "E major"
+				},
+				{
+					"start": 100,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "swd-14_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.21835443037974667
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 40,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 60,
+					"value": "B minor"
+				},
+				{
+					"start": 140,
+					"value": "E major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 40,
+					"value": "A♭ minor"
+				},
+				{
+					"start": 60,
+					"value": "B minor"
+				},
+				{
+					"start": 140,
+					"value": "E major"
+				}
+			]
+		},
+		{
+			"id": "swd-14_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.21127673363577476
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 60,
+					"value": "C♯ major"
+				},
+				{
+					"start": 90,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 60,
+					"value": "C♯ major"
+				},
+				{
+					"start": 90,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "swd-15_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B minor"
+					}
+				],
+				"margin": 0.24301675977653622
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 30,
+					"value": "A major"
+				},
+				{
+					"start": 50,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 60,
+					"value": "B minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B minor"
+				},
+				{
+					"start": 30,
+					"value": "A major"
+				},
+				{
+					"start": 50,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 60,
+					"value": "B minor"
+				}
+			]
+		},
+		{
+			"id": "swd-15_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.2782874617737008
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 30,
+					"value": "A♭ major"
+				},
+				{
+					"start": 60,
+					"value": "B♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 30,
+					"value": "A♭ major"
+				},
+				{
+					"start": 60,
+					"value": "B♭ minor"
+				}
+			]
+		},
+		{
+			"id": "swd-16_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.1277602523659308
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "swd-16_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C♯ minor"
+					},
+					{
+						"start": 70,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.25249755585913913
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 70,
+					"value": "C♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ minor"
+				},
+				{
+					"start": 70,
+					"value": "C♯ major"
+				}
+			]
+		},
+		{
+			"id": "swd-17_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.14739413680781788
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "A major"
+				},
+				{
+					"start": 120,
+					"value": "D minor"
+				},
+				{
+					"start": 170,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "A major"
+				},
+				{
+					"start": 120,
+					"value": "D minor"
+				},
+				{
+					"start": 170,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "swd-17_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C major"
+					}
+				],
+				"margin": 0.2085492227979273
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 130,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 140,
+					"value": "C major"
+				},
+				{
+					"start": 150,
+					"value": "E minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 130,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 140,
+					"value": "C major"
+				},
+				{
+					"start": 150,
+					"value": "E minor"
+				}
+			]
+		},
+		{
+			"id": "swd-18_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					}
+				],
+				"margin": 0.09797297297297303
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D minor"
+				}
+			]
+		},
+		{
+			"id": "swd-18_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.1615598885793871
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			]
+		},
+		{
+			"id": "swd-19_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A major"
+					}
+				],
+				"margin": 0.11005830903790094
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "swd-19_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					}
+				],
+				"margin": 0.13229308005427376
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "swd-20_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 60,
+						"value": "D minor"
+					},
+					{
+						"start": 100,
+						"value": "F minor"
+					}
+				],
+				"margin": 0.07711754282339026
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F minor"
+				},
+				{
+					"start": 50,
+					"value": "F major"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F minor"
+				},
+				{
+					"start": 50,
+					"value": "F major"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F minor"
+				}
+			]
+		},
+		{
+			"id": "swd-20_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 50,
+						"value": "D minor"
+					},
+					{
+						"start": 90,
+						"value": "F minor"
+					}
+				],
+				"margin": 0.026795065751192608
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F minor"
+				},
+				{
+					"start": 30,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 40,
+					"value": "F major"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F minor"
+				},
+				{
+					"start": 30,
+					"value": "E♭ minor"
+				},
+				{
+					"start": 40,
+					"value": "F major"
+				},
+				{
+					"start": 80,
+					"value": "A minor"
+				},
+				{
+					"start": 100,
+					"value": "F minor"
+				}
+			]
+		},
+		{
+			"id": "swd-21_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					},
+					{
+						"start": 150,
+						"value": "C minor"
+					},
+					{
+						"start": 190,
+						"value": "F major"
+					}
+				],
+				"margin": 0.008551020408163978
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 20,
+					"value": "B♭ major"
+				},
+				{
+					"start": 60,
+					"value": "F major"
+				},
+				{
+					"start": 150,
+					"value": "C minor"
+				},
+				{
+					"start": 190,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				},
+				{
+					"start": 20,
+					"value": "B♭ major"
+				},
+				{
+					"start": 60,
+					"value": "F major"
+				},
+				{
+					"start": 150,
+					"value": "C minor"
+				},
+				{
+					"start": 190,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "swd-21_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "E♭ major"
+					},
+					{
+						"start": 160,
+						"value": "E♭ minor"
+					},
+					{
+						"start": 190,
+						"value": "E♭ major"
+					}
+				],
+				"margin": 0.09037037037037124
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				},
+				{
+					"start": 90,
+					"value": "F minor"
+				},
+				{
+					"start": 100,
+					"value": "E♭ major"
+				},
+				{
+					"start": 180,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 190,
+					"value": "E♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				},
+				{
+					"start": 90,
+					"value": "F minor"
+				},
+				{
+					"start": 100,
+					"value": "E♭ major"
+				},
+				{
+					"start": 180,
+					"value": "B♭ minor"
+				},
+				{
+					"start": 190,
+					"value": "E♭ major"
+				}
+			]
+		},
+		{
+			"id": "swd-22_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					},
+					{
+						"start": 40,
+						"value": "F♯ major"
+					}
+				],
+				"margin": 0.13035972126310497
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				},
+				{
+					"start": 70,
+					"value": "F♯ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C♯ major"
+				},
+				{
+					"start": 70,
+					"value": "F♯ minor"
+				}
+			]
+		},
+		{
+			"id": "swd-22_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					}
+				],
+				"margin": 0.10253164556962062
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			]
+		},
+		{
+			"id": "swd-23_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 90,
+						"value": "G minor"
+					},
+					{
+						"start": 140,
+						"value": "G major"
+					}
+				],
+				"margin": 0.08523813230245002
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 50,
+					"value": "E minor"
+				},
+				{
+					"start": 70,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "B♭ major"
+				},
+				{
+					"start": 120,
+					"value": "G minor"
+				},
+				{
+					"start": 140,
+					"value": "B minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 50,
+					"value": "E minor"
+				},
+				{
+					"start": 70,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "B♭ major"
+				},
+				{
+					"start": 120,
+					"value": "G minor"
+				},
+				{
+					"start": 140,
+					"value": "B minor"
+				}
+			]
+		},
+		{
+			"id": "swd-23_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 80,
+						"value": "G minor"
+					},
+					{
+						"start": 130,
+						"value": "G major"
+					}
+				],
+				"margin": 0.07810129597666271
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 80,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "B♭ major"
+				},
+				{
+					"start": 120,
+					"value": "G minor"
+				},
+				{
+					"start": 130,
+					"value": "B minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "G major"
+				},
+				{
+					"start": 80,
+					"value": "D major"
+				},
+				{
+					"start": 100,
+					"value": "B♭ major"
+				},
+				{
+					"start": 120,
+					"value": "G minor"
+				},
+				{
+					"start": 130,
+					"value": "B minor"
+				}
+			]
+		},
+		{
+			"id": "swd-24_HU33",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 60,
+						"value": "G minor"
+					},
+					{
+						"start": 80,
+						"value": "G major"
+					},
+					{
+						"start": 130,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.18478069669968417
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "swd-24_SC06",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "G major"
+					},
+					{
+						"start": 60,
+						"value": "G minor"
+					},
+					{
+						"start": 100,
+						"value": "G major"
+					},
+					{
+						"start": 130,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.06672247058029919
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 130,
+					"value": "G minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 130,
+					"value": "G minor"
+				}
+			]
+		},
+		{
+			"id": "s53-fifth-voice-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.15370370370370387
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A major"
+				}
+			]
+		},
+		{
+			"id": "s53-fifth-voice-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.15119916579770593
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C major"
+				}
+			]
+		},
+		{
+			"id": "s53-fifth-voice-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.16377314814814783
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "E♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-fifth-voice-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.14781491002570715
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ major"
+				}
+			]
+		},
+		{
+			"id": "s53-relative-tie-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.03716814159292044
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "s53-relative-tie-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.019900497512437915
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "s53-relative-tie-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.02267699115044239
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-relative-tie-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.027372262773722584
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "s53-one-four-vamp-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.01061946902654916
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "s53-one-four-vamp-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.015422885572139352
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "s53-one-four-vamp-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.01769911504424764
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-one-four-vamp-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.023114355231143746
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "s53-blues-sevenths-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.25905432595573497
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "s53-blues-sevenths-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.2556561085972846
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "s53-blues-sevenths-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.24433249370277096
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-blues-sevenths-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.2527548209366395
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "s53-minor-major-five-Am",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A minor"
+					}
+				],
+				"margin": 0.3226950354609927
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A minor"
+				}
+			]
+		},
+		{
+			"id": "s53-minor-major-five-Cm",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "C minor"
+					}
+				],
+				"margin": 0.3091451292246518
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "C minor"
+				}
+			]
+		},
+		{
+			"id": "s53-minor-major-five-F#m",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F♯ minor"
+					}
+				],
+				"margin": 0.30177187153931356
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F♯ minor"
+				}
+			]
+		},
+		{
+			"id": "s53-minor-major-five-Bbm",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B♭ minor"
+					}
+				],
+				"margin": 0.3169099756690999
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B♭ minor"
+				}
+			]
+		},
+		{
+			"id": "s53-borrowed-chords-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.018141592920354048
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "s53-borrowed-chords-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.047263681592039586
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "s53-borrowed-chords-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.03425414364640912
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-borrowed-chords-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.017618469015795814
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				}
+			]
+		},
+		{
+			"id": "s53-modulation-up-tone-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					},
+					{
+						"start": 60,
+						"value": "C♯ minor"
+					}
+				],
+				"margin": 0.0116099773242631
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 60,
+					"value": "E major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 60,
+					"value": "E major"
+				}
+			]
+		},
+		{
+			"id": "s53-modulation-up-tone-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D minor"
+					},
+					{
+						"start": 50,
+						"value": "E minor"
+					}
+				],
+				"margin": 0.0018575963718822663
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 50,
+					"value": "G major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 50,
+					"value": "G major"
+				}
+			]
+		},
+		{
+			"id": "s53-modulation-up-tone-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F minor"
+					},
+					{
+						"start": 50,
+						"value": "G minor"
+					}
+				],
+				"margin": 0.008359183673469345
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 50,
+					"value": "B♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 50,
+					"value": "B♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-modulation-up-tone-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					},
+					{
+						"start": 40,
+						"value": "C♯ major"
+					}
+				],
+				"margin": 0.0027120181405898337
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				},
+				{
+					"start": 40,
+					"value": "B♭ minor"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				},
+				{
+					"start": 40,
+					"value": "B♭ minor"
+				}
+			]
+		},
+		{
+			"id": "s53-rest-on-five-D",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "D major"
+					}
+				],
+				"margin": 0.13973063973063962
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 40,
+					"value": "A major"
+				},
+				{
+					"start": 70,
+					"value": "D major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "D major"
+				},
+				{
+					"start": 40,
+					"value": "A major"
+				},
+				{
+					"start": 70,
+					"value": "D major"
+				}
+			]
+		},
+		{
+			"id": "s53-rest-on-five-F",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "F major"
+					}
+				],
+				"margin": 0.1318785578747627
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 30,
+					"value": "C major"
+				},
+				{
+					"start": 60,
+					"value": "F major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "F major"
+				},
+				{
+					"start": 30,
+					"value": "C major"
+				},
+				{
+					"start": 70,
+					"value": "F major"
+				}
+			]
+		},
+		{
+			"id": "s53-rest-on-five-Ab",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "A♭ major"
+					}
+				],
+				"margin": 0.14353312302839133
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 30,
+					"value": "E♭ major"
+				},
+				{
+					"start": 60,
+					"value": "A♭ major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "A♭ major"
+				},
+				{
+					"start": 30,
+					"value": "E♭ major"
+				},
+				{
+					"start": 60,
+					"value": "A♭ major"
+				}
+			]
+		},
+		{
+			"id": "s53-rest-on-five-B",
+			"rule": {
+				"keys": [
+					{
+						"start": 0,
+						"value": "B major"
+					}
+				],
+				"margin": 0.17129629629629645
+			},
+			"detector": [
+				{
+					"start": 0,
+					"value": "B major"
+				},
+				{
+					"start": 30,
+					"value": "F♯ major"
+				},
+				{
+					"start": 50,
+					"value": "B major"
+				}
+			],
+			"detectorMix": [
+				{
+					"start": 0,
+					"value": "B major"
+				},
+				{
+					"start": 30,
+					"value": "F♯ major"
+				},
+				{
+					"start": 50,
+					"value": "B major"
+				}
+			]
+		}
+	]
+}
