@@ -7,7 +7,10 @@ can then evaluate"). Nothing has been run, downloaded or spent. The
 bench finishes this brief, pins what it leaves open ("Left to the
 bench" at the end), registers it by commit, and only then runs the
 first scored stage. The research behind it, with its sources, is
-docs/LANDSCAPE-2026-12-02-stem-splitting.md.
+docs/LANDSCAPE-2026-12-02-stem-splitting.md. Kevin settled the corpus
+the same day ("I may have other songs to offer later but not at
+present. I agree."): a fixed subset of MUSDB18-HQ's test set beside the
+band's five multitracks, as written below.
 
 ## Why
 
@@ -39,7 +42,7 @@ open.
 
 ## Corpus
 
-**Primary: the band's own multitracks.** Kevin holds exclusive rights
+**The band's own multitracks.** Kevin holds exclusive rights
 to MMKK's originals on Stem Shovel (the rights exception registered in
 Study 10, Amendment 1). The bench already holds five songs with stems,
 fetched from their public song pages into gitignored `corpus-mmkk/` by
@@ -48,28 +51,39 @@ fetched from their public song pages into gitignored `corpus-mmkk/` by
 peaceful-dreams (6). The other three entries are single files and have
 no truth.
 
-**The gap.** The approved plan asks for about 16 scored songs and 2
-pilot songs. Five is too few for the registered intervals (below). It
-is Kevin's call how the corpus grows, and the bench does not register
-until he has made it:
+**The band's five are too few to carry intervals**, so the corpus has
+two parts (Kevin's decision, 2026-12-02):
 
-- (a) more of the band's multitracks, made available as the first five
-  were (public song pages, or files handed over), up to 18; or
-- (b) the five as the primary set, reported descriptively with no
-  interval claims, beside a research anchor from MUSDB18-HQ's test set
-  (Kevin, 2026-12-02: licensing is not an issue for research), which
-  supplies the count and ties the bench's numbers to published ones; or
-- (c) both.
+- **The public set, which carries the statistics:** 15 songs of
+  MUSDB18-HQ's test set, drawn by a committed seed from its 50, with 2
+  more drawn by the same seed as pilot songs. Kevin: licensing is not an
+  issue for research. The dataset is released for research on request;
+  if the fetch needs an account, it is Kevin's. Its truth is four
+  classes (vocals, drums, bass, other), so it scores the four-stem task
+  only. The interval gates (G1, G2, G3) are decided on it.
+- **The band's five, which carry the verdict:** scored by the same
+  graders and reported song by song, with no interval claimed. They are
+  the only material no benchmark was tuned on, and the only truth for
+  guitar and piano. A system that leads on the public set and not on
+  the band's songs is a finding, stated as such, and the report gives
+  both tables side by side.
+- **More of the band's multitracks may come later.** Each joins by an
+  amendment registered before it is scored; nothing already scored is
+  rescored for it.
 
 A recording that came from another account, or any user's audio, never
 enters this repository or this machine for this study. Audio is never
 committed: the manifest carries URLs or paths, SHA-256, bytes,
 durations and the class mapping.
 
-**The songs are public** on Stem Shovel, so "no model has heard them"
-is likely and not certain. The report says so.
+**What the models may have heard.** The band's songs are public on
+Stem Shovel, so "no model has heard them" is likely and not certain.
+MUSDB18-HQ's test set is the field's held-out set, but a community
+checkpoint whose training data is undisclosed may have seen it. The
+report says both.
 
-**Class mapping, fixed before scoring.** A written table per song
+**Class mapping, fixed before scoring.** MUSDB18-HQ's stems are already
+the four classes. For the band's songs a written table per song
 assigns every session track to a class: lead and backing vocals to
 vocals; kit, room and percussion to drums; bass guitar and synth bass
 to bass; guitars to other in the four-stem task and to guitar in the
@@ -82,12 +96,13 @@ mastering. Where a mastered mix exists it is a secondary condition
 (stage 7), scored with gain-tolerant measures only and labelled as not
 comparable.
 
-**Strata.** Songs with and without vocals, dense and sparse
-arrangements, at least one with keys and two guitars. With five songs
-the strata are whatever the five are; the report lists them.
+**Strata.** The public subset is whatever the seed draws; the band's
+five are what they are. The report lists, per song, whether it has
+vocals, keys and more than one guitar.
 
-**Pilot songs** (two, or one if the corpus stays at five) run the whole
-pipeline before registration closes and are never scored.
+**Pilot songs** (the two drawn from MUSDB18-HQ's test set outside the
+15) run the whole pipeline before registration closes and are never
+scored.
 
 ## Candidates
 
@@ -161,12 +176,18 @@ The analyst never listens and never judges.
 Paired per song against htdemucs. Per stem: the median difference with
 a song-level bootstrap 95% interval (10,000 resamples), Wilcoxon
 signed-rank as a second test, Holm correction across systems and
-stems. The smallest difference of interest is 0.5 dB. With fewer than
-12 scored songs no interval is claimed: the per-song differences are
-tabled, and the gates that need an interval are reported as "not
-decidable at this corpus size".
+stems. The smallest difference of interest is 0.5 dB. The intervals
+are computed on the 15 public songs. A set of fewer than 12 songs
+claims no interval: the band's five are tabled song by song, with the
+median beside them as a description, and a later amendment that brings
+the band's set to 12 or more may compute its own.
 
-## Gates (proposed; Kevin confirms them at registration, and they are not moved after)
+## Gates (as proposed to Kevin on 2026-12-02 and agreed with the plan; not moved after registration)
+
+G1 to G3 are decided on the public set. G4 has guitar and piano truth
+only in the band's songs, so its SDR half is read there, descriptively,
+and its listening half decides. G5 to G11 are read on every song they
+apply to.
 
 | Gate | Pass rule |
 |---|---|
@@ -221,8 +242,9 @@ that needs money or a third party names its fence; nothing past stage
 
 ## Left to the bench
 
-- The corpus decision is Kevin's ((a), (b) or (c) above); the manifest
-  and the mapping tables follow it.
+- The seed and the draw of MUSDB18-HQ's test songs (15 scored, 2
+  pilot), the dataset's fetch (about 23 GB; it may need Kevin's
+  account) and its manifest; the mapping tables for the band's five.
 - Which checkpoints, by file and SHA-256, stand for "the best available
   BS-RoFormer four-stem checkpoint" and for each community model, and
   where each is fetched from.
@@ -231,6 +253,5 @@ that needs money or a third party names its fence; nothing past stage
 - The alignment maximum, the resampler, and the reference devices for
   stage 2.
 - The clip timestamps for stage 5 and the long file for stage 7.
-- Whether MUSDB18-HQ's test set, if used, is the whole 50 or a fixed
-  subset drawn by a committed seed.
-- Kevin's confirmation of the gates.
+- If stage 1's time on this machine's CPU allows, whether the whole 50
+  are run as a secondary table (the 15 stay the registered set).
